@@ -1,0 +1,4 @@
+dist/
+pdf/*.pdf
+img/*.png
+__pycache__/
