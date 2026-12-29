@@ -2185,6 +2185,374 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "day": 7,
+   "dont_gu": "સોકેટ-વાયરને ક્યારેય અડો નહીં.",
+   "goal": "Sort clothes for hot, cold and rainy weather; name home technology safely (look only, never touch sockets or wires); tell a play coin from a play note in a pretend shop; meet Hindi letter ब with a rain poem.",
+   "icon": "🌦️",
+   "materials": [
+    [
+     "👕",
+     "Hot / cold / rain clothes"
+    ],
+    [
+     "🧺",
+     "3 baskets"
+    ],
+    [
+     "🪙",
+     "Large play coins + notes"
+    ],
+    [
+     "📱",
+     "Tech picture cards"
+    ],
+    [
+     "🔤",
+     "Big Hindi letter card"
+    ],
+    [
+     "🧸",
+     "Soft toy + book"
+    ]
+   ],
+   "nanny": [
+    {
+     "gu": "કપડાં હવામાન પ્રમાણે ટોપલીમાં મૂકો",
+     "icon": "👕",
+     "min": 8,
+     "say": "ગરમીમાં ટી-શર્ટ, ઠંડીમાં સ્વેટર, વરસાદમાં રેઈનકોટ!"
+    },
+    {
+     "gu": "ફોન, ટીવી, પંખો દૂરથી બતાવો",
+     "icon": "📱",
+     "min": 6,
+     "say": "ફક્ત જુઓ. સોકેટ-વાયરને અડો નહીં!"
+    },
+    {
+     "gu": "રમકડાની દુકાન: સિક્કો અને નોટ",
+     "icon": "🪙",
+     "min": 8,
+     "say": "સિક્કો ગોળ, નોટ લંબચોરસ"
+    },
+    {
+     "gu": "બ અક્ષર અને વરસાદની કવિતા",
+     "icon": "🌧️",
+     "min": 5,
+     "say": "બ-બ-બારિશ! છમ છમ!"
+    },
+    {
+     "gu": "વાર્તા, કપડાં ગોઠવો",
+     "icon": "📖",
+     "min": 5,
+     "say": "બહુ સરસ!"
+    }
+   ],
+   "parent": [
+    {
+     "t": "Hello + weather",
+     "min": 3,
+     "do": "Look out of the window together. Feel the air on your hand. Name today's weather and feelings; mime hot (fan), cold (shiver), rain (wiggle fingers down).",
+     "say": "How is the weather today — sunny, cold or rainy? How do you feel?"
+    },
+    {
+     "t": "Weather clothes dash (movement first)",
+     "min": 8,
+     "do": "Three baskets with sun / cold / rain signs. Child carries ONE item at a time: T-shirt and shorts to sun, sweater and cap to cold, raincoat and gumboots to rain. March back each time; call a weather and freeze. Clear floor first; umbrella stays closed pointing down; no running in gumboots.",
+     "say": "Garmi! T-shirt goes in the sun basket. Sardi — brr, sweater! Baarish — chham chham, raincoat! Freeze!"
+    },
+    {
+     "t": "Look-only technology & electricity safety",
+     "min": 6,
+     "do": "Sit together in a safe spot. Point from a distance (or use picture cards) and name phone, TV, fan, fridge, lamp and what each does. Teach the rule once, clearly. Adult only touches switches; child never touches sockets, plugs or wires.",
+     "say": "We look with our eyes. We play with toys, not electricity. We never touch sockets or wires."
+    },
+    {
+     "t": "Pretend shop: coin or note?",
+     "min": 8,
+     "do": "Large play money only (cardboard circles = coins, paper rectangles = notes), counted before and after. Put 1 dot on a card = pay 1 coin, 2 dots = pay 1 note. Child buys a tech card, puts it in the bag, says thank you. Teddy can be the next customer.",
+     "say": "Coin is round. Note is a rectangle. One dot — one coin, please. Thank you!"
+    },
+    {
+     "t": "Hindi ब + rain poem",
+     "min": 5,
+     "do": "Show a big ब card. Trace it in the air together. Rain fingers, umbrella mime, duck walk for ब से बत्तख. Slow the rain down at the end to calm.",
+     "say": "ब-ब-बारिश! Chham chham rain. ब-ब-बत्तख! Now slow rain… shhh."
+    },
+    {
+     "t": "Story + tidy (calm close)",
+     "min": 5,
+     "do": "Short picture book, child turns pages. Clothes carried one by one to the laundry basket, play money counted back into its box together.",
+     "say": "Sun sleeps, rain sleeps, you sleep. Goodnight."
+    }
+   ],
+   "safety": "Electricity is look-only from a safe seat: never touch sockets, plugs or wires; an adult handles switches. Large play money only, counted back at the end. Clear floor; umbrella closed pointing down; no running in gumboots; nothing wrapped round the neck.",
+   "safety_gu": "મોટા રમકડા સિક્કા જ વાપરો. સાચા પૈસા નહીં.",
+   "success": "Puts or points one clothing item to the right weather basket; points to a tech item or repeats the look-only rule; gives a coin vs a note in the shop; copies rain fingers or the ब sound. Any one = success.",
+   "title": "Weather Clothes, Safe Shop & Rain Poem",
+   "title_gu": "હવામાનનાં કપડાં, સલામત દુકાન",
+   "nanny_blocks": [
+    {
+     "title_gu": "નમસ્તે + હવામાન",
+     "icon": "🌦️",
+     "min": 3,
+     "transition_gu": "હવે કપડાં લઈને ચાલીએ",
+     "items": [
+      {
+       "icon": "☀️",
+       "label_gu": "બહાર જુઓ",
+       "do_gu": "બારી પાસેથી આકાશ બતાવો",
+       "say_gu": "આજે હવામાન કેવું છે?"
+      },
+      {
+       "icon": "😊",
+       "label_gu": "લાગણી",
+       "do_gu": "હસતો અને થાકેલો ચહેરો કરો",
+       "say_gu": "તું ખુશ છે કે થાક્યો છે?"
+      },
+      {
+       "icon": "🌦️",
+       "label_gu": "ત્રણ હવામાન",
+       "do_gu": "ગરમી, ઠંડી, વરસાદનો અભિનય કરો",
+       "say_gu": "ગરમી! ઠંડી! વરસાદ!"
+      }
+     ]
+    },
+    {
+     "title_gu": "હવામાનનાં કપડાં",
+     "icon": "👕",
+     "min": 8,
+     "transition_gu": "હવે બેસીને ફક્ત જોઈએ",
+     "items": [
+      {
+       "icon": "🧺",
+       "label_gu": "ત્રણ ટોપલી",
+       "do_gu": "સૂરજ, ઠંડી, વરસાદની ટોપલી બતાવો",
+       "say_gu": "આ સૂરજની ટોપલી"
+      },
+      {
+       "icon": "👕",
+       "label_gu": "ટી-શર્ટ",
+       "do_gu": "ટી-શર્ટ સૂરજ ટોપલીમાં મૂકવા દો",
+       "say_gu": "ગરમીમાં ટી-શર્ટ!"
+      },
+      {
+       "icon": "🩳",
+       "label_gu": "શોર્ટ્સ",
+       "do_gu": "શોર્ટ્સ લઈને ધીમે ચાલો",
+       "say_gu": "શોર્ટ્સ પણ ગરમીમાં"
+      },
+      {
+       "icon": "🧥",
+       "label_gu": "સ્વેટર",
+       "do_gu": "સ્વેટર ઠંડી ટોપલીમાં મૂકો",
+       "say_gu": "ઠંડીમાં સ્વેટર, બરર!"
+      },
+      {
+       "icon": "🧢",
+       "label_gu": "ટોપી",
+       "do_gu": "ટોપી કે મોજાં ઠંડી ટોપલીમાં",
+       "say_gu": "ઠંડીમાં ટોપી પહેરીએ"
+      },
+      {
+       "icon": "☂️",
+       "label_gu": "વરસાદી કોટ",
+       "do_gu": "રેઈનકોટ વરસાદ ટોપલીમાં મૂકો",
+       "say_gu": "વરસાદમાં રેઈનકોટ, છમ છમ!"
+      },
+      {
+       "icon": "🥾",
+       "label_gu": "ગમબૂટ",
+       "do_gu": "ગમબૂટ ધીમે લઈ જાઓ, દોડો નહીં",
+       "say_gu": "વરસાદમાં ગમબૂટ"
+      },
+      {
+       "icon": "✋",
+       "label_gu": "થોભો રમત",
+       "do_gu": "હવામાન બોલો, બાળક ટોપલી પાસે જાય",
+       "say_gu": "વરસાદ! થોભો! શાબાશ!"
+      }
+     ]
+    },
+    {
+     "title_gu": "ફક્ત જુઓ: વીજળી",
+     "icon": "💡",
+     "min": 6,
+     "transition_gu": "હવે રમકડાની દુકાન",
+     "items": [
+      {
+       "icon": "🪑",
+       "label_gu": "સલામત જગ્યા",
+       "do_gu": "ગાદી પર બેસો, દૂરથી બતાવો",
+       "say_gu": "અહીં બેસીને જોઈએ"
+      },
+      {
+       "icon": "📱",
+       "label_gu": "ફોન",
+       "do_gu": "ફોનનું ચિત્ર કે રમકડું બતાવો",
+       "say_gu": "આ ફોન છે"
+      },
+      {
+       "icon": "📺",
+       "label_gu": "ટીવી",
+       "do_gu": "ટીવી તરફ આંગળી બતાવો, અડો નહીં",
+       "say_gu": "આ ટીવી છે. ફક્ત જુઓ"
+      },
+      {
+       "icon": "🌀",
+       "label_gu": "પંખો",
+       "do_gu": "પંખો બતાવો, હાથ ફેરવો",
+       "say_gu": "પંખો હવા આપે છે"
+      },
+      {
+       "icon": "🧊",
+       "label_gu": "ફ્રિજ",
+       "do_gu": "ફ્રિજ તરફ આંગળી બતાવો",
+       "say_gu": "ફ્રિજ ઠંડું રાખે છે"
+      },
+      {
+       "icon": "💡",
+       "label_gu": "દીવો",
+       "do_gu": "દીવો બતાવો, સ્વિચ મોટા જ અડે",
+       "say_gu": "સોકેટ-વાયરને અડો નહીં!"
+      }
+     ]
+    },
+    {
+     "title_gu": "રમકડાની દુકાન",
+     "icon": "🪙",
+     "min": 8,
+     "transition_gu": "હવે વરસાદની કવિતા",
+     "items": [
+      {
+       "icon": "🪙",
+       "label_gu": "ગોળ સિક્કો",
+       "do_gu": "મોટો રમકડા સિક્કો બતાવો",
+       "say_gu": "સિક્કો ગોળ છે"
+      },
+      {
+       "icon": "💵",
+       "label_gu": "નોટ",
+       "do_gu": "મોટી રમકડા નોટ બતાવો",
+       "say_gu": "નોટ લંબચોરસ છે"
+      },
+      {
+       "icon": "🛍️",
+       "label_gu": "થેલી",
+       "do_gu": "ખરીદીની થેલી આપો",
+       "say_gu": "થેલી લે, દુકાન શરૂ!"
+      },
+      {
+       "icon": "📱",
+       "label_gu": "ફોન ખરીદો",
+       "do_gu": "એક ટપકું એટલે એક સિક્કો આપો",
+       "say_gu": "એક સિક્કો આપો"
+      },
+      {
+       "icon": "📺",
+       "label_gu": "ટીવી ખરીદો",
+       "do_gu": "બે ટપકાં એટલે એક નોટ આપો",
+       "say_gu": "એક નોટ આપો"
+      },
+      {
+       "icon": "🙏",
+       "label_gu": "આભાર",
+       "do_gu": "વસ્તુ આપી આભાર બોલાવો",
+       "say_gu": "આભાર! ફરી આવજો"
+      },
+      {
+       "icon": "🧸",
+       "label_gu": "ટેડી ગ્રાહક",
+       "do_gu": "ટેડી માટે એક વસ્તુ ખરીદો",
+       "say_gu": "ટેડી માટે શું લઈએ?"
+      },
+      {
+       "icon": "🔢",
+       "label_gu": "પૈસા ગણો",
+       "do_gu": "બધા રમકડા પૈસા ગણીને મૂકો",
+       "say_gu": "એક, બે, ત્રણ, ચાર!"
+      }
+     ]
+    },
+    {
+     "title_gu": "બ અક્ષર + વરસાદ",
+     "icon": "🌧️",
+     "min": 5,
+     "transition_gu": "હવે વાર્તા અને ગોઠવણ",
+     "items": [
+      {
+       "icon": "🔤",
+       "label_gu": "બ અક્ષર",
+       "do_gu": "મોટો બ બતાવો, આંગળી ફેરવો",
+       "say_gu": "બ-બ-બારિશ!"
+      },
+      {
+       "icon": "🌧️",
+       "label_gu": "વરસાદ આંગળી",
+       "do_gu": "આંગળીઓ નીચે હલાવો",
+       "say_gu": "છમ છમ વરસાદ!"
+      },
+      {
+       "icon": "☂️",
+       "label_gu": "છત્રી",
+       "do_gu": "હાથથી છત્રીનો અભિનય કરો",
+       "say_gu": "છત્રી ખોલો, વરસાદથી બચો"
+      },
+      {
+       "icon": "🦆",
+       "label_gu": "બતક",
+       "do_gu": "બતક જેમ ચાલો, અવાજ કરો",
+       "say_gu": "બ-બ-બતક! ક્વેક ક્વેક"
+      },
+      {
+       "icon": "🤲",
+       "label_gu": "ધીમો વરસાદ",
+       "do_gu": "ધીમે આંગળી હલાવો, શ્વાસ લો",
+       "say_gu": "ધીમો વરસાદ, શાંત..."
+      }
+     ]
+    },
+    {
+     "title_gu": "વાર્તા + ગોઠવણ",
+     "icon": "📖",
+     "min": 5,
+     "transition_gu": "આજનું કામ પૂરું!",
+     "items": [
+      {
+       "icon": "📖",
+       "label_gu": "પુસ્તક ખોલો",
+       "do_gu": "બાળકને પુસ્તક પકડવા દો",
+       "say_gu": "વાર્તા શરૂ"
+      },
+      {
+       "icon": "🖼️",
+       "label_gu": "ચિત્ર",
+       "do_gu": "એક ચિત્ર પર આંગળી મૂકો",
+       "say_gu": "આ શું છે?"
+      },
+      {
+       "icon": "👉",
+       "label_gu": "પાનું ફેરવો",
+       "do_gu": "બાળકને પાનું ફેરવવા દો",
+       "say_gu": "તું પાનું ફેરવ"
+      },
+      {
+       "icon": "🧺",
+       "label_gu": "કપડાં ગોઠવો",
+       "do_gu": "કપડાં ટોપલીમાં મૂકો સાથે મળીને",
+       "say_gu": "બધાં કપડાં ઘરે જાય"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "શાબાશ",
+       "do_gu": "તાળી પાડો, હસો",
+       "say_gu": "બહુ સરસ! આજે પૂરું"
+      }
+     ]
+    }
+   ]
   }
  ],
  "note": "Activities mapped to topics in the supplied Cambridge EY-1 curriculum PDF. Not Cambridge-accredited or Cambridge-recommended."
