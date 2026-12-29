@@ -12,6 +12,7 @@ for(const dir of ['pdf','img']){
   }
 }
 for(const f of readdirSync('dist/assets/brand')) if(f.endsWith('.b64')){writeFileSync(join('dist/assets/brand',f.slice(0,-4)),Buffer.from(readFileSync(join('dist/assets/brand',f),'utf8').trim(),'base64'));rmSync(join('dist/assets/brand',f));}
+writeFileSync('dist/favicon.ico',Buffer.from(readFileSync('favicon.ico.b64','utf8').trim(),'base64'));
 writeFileSync('dist/.nojekyll','');
 const days=JSON.parse(readFileSync('data/days.json','utf8')).days;
 for(const d of days){for(const f of [`pdf/day${d.day}-nanny-gujarati.pdf`,`img/day${d.day}-nanny-sheet.png`]) if(!existsSync(join('dist',f))) throw new Error('Missing '+f);}
