@@ -1,1 +1,2191 @@
-{"days":[{"date":"2026-12-24","day":1,"dont_gu":"બાળકને દબાણ ન કરો. રમત જેવું રાખો.","goal":"Name body parts, use senses, compare big/small, hear sounds s and a.","icon":"👀","materials":[["🪞","Mirror"],["🍎","Apple / fruit"],["🔔","Bell"],["🧸","Soft toy"],["🥄","Big + small spoon"],["⚽","Big + small ball"]],"nanny":[{"gu":"અરીસામાં જુઓ","icon":"🪞","min":5,"say":"આંખો જુએ છે, કાન સાંભળે છે"},{"gu":"ફળ સૂંઘો, ઘંટડી સાંભળો","icon":"👃","min":5,"say":"શું સુગંધ આવે છે?"},{"gu":"મોટી ચમચી, નાની ચમચી બતાવો","icon":"🥄","min":5,"say":"મોટી ચમચી આપો"},{"gu":"અવાજ રમત: s અને a","icon":"🍎","min":5,"say":"s-s-sun, a-a-apple"},{"gu":"વાર્તા + બધું ગોઠવો","icon":"📖","min":5,"say":"બહુ સરસ! હવે ગોઠવીએ"}],"parent":[{"do":"Look outside together. Let child point or say one word. Model: “I feel happy.”","min":3,"say":"Good morning! Is it sunny or cloudy? How do you feel — happy, tired or hungry?","t":"Hello + weather"},{"do":"Stand facing child. Do each action slowly, wait for copy. Praise effort.","min":5,"say":"Touch your nose! Touch your ears! Jump, stretch, turn round!","t":"Movement: copy me"},{"do":"In mirror, point to each part, then use it: smell fruit, hear bell, touch soft toy and rough cloth.","min":8,"say":"Eyes see. Ears hear. Nose smells. Mouth tastes. Hands touch.","t":"Mirror body parts"},{"do":"Put pairs out. Ask big, then small. Line two toys: which is tall, which is short?","min":7,"say":"Give me the BIG spoon. Now the small spoon.","t":"Big and small"},{"do":"Say sound, not letter name. Find objects starting with s, then a. Trace big letter in air.","min":6,"say":"s-s-sun. a-a-apple.","t":"Sounds s and a"},{"do":"Short picture book, child turns pages. Tidy together, calm finish.","min":6,"say":"You noticed so much today. Let us put everything back.","t":"Story + tidy"}],"safety":"Supervise small objects. No tasting unknown things; smell and touch only.","safety_gu":"નાની વસ્તુ મોંમાં ન નાખવા દો.","success":"Names or points to 2–3 body parts; gives big/small correctly once; copies s or a sound.","title":"Myself & My Senses","title_gu":"હું અને મારી ઇન્દ્રિયો"},{"date":"2026-12-25","day":2,"dont_gu":"આકારના નામ યાદ કરાવવા દબાણ ન કરો.","goal":"Name family members, find circle/square/triangle/rectangle, ball turn-taking.","icon":"⭕","materials":[["📷","Family photos"],["⚽","Soft ball"],["🍽️","Round plate"],["📱","Phone/book (rectangle)"],["🧱","Blocks"]],"nanny":[{"gu":"કુટુંબના ફોટા જુઓ","icon":"📷","min":5,"say":"આ કોણ છે?"},{"gu":"દડો ફેંકો, વારો રાખો","icon":"⚽","min":5,"say":"તારો વારો, મારો વારો"},{"gu":"ગોળ વસ્તુ શોધો","icon":"⭕","min":5,"say":"થાળી ગોળ છે"},{"gu":"ત્રિકોણ, ચોરસ શોધો","icon":"🔺","min":5,"say":"આ કયો આકાર છે?"},{"gu":"ગીત + ગોઠવણ","icon":"🎵","min":5,"say":"બહુ સરસ!"}],"parent":[{"do":"Weather check, feelings word, sit with family photos.","min":3,"say":"How do you feel today? Who will we see in photos?","t":"Hello + feelings"},{"do":"Sit opposite, roll ball, wait each turn. Then throw/catch gently.","min":5,"say":"Roll to me… stop… go! Your turn, my turn.","t":"Ball turns"},{"do":"Name each person. Count people in one photo touching each face.","min":8,"say":"Who is this? Who cooks? Who plays with you? Who do you hug?","t":"Family talk"},{"do":"Hunt shapes at home. Sort blocks by shape. Make shape with sticks/dough.","min":8,"say":"Plate is round like a circle. Door is rectangle. Find a triangle!","t":"Shape hunt"},{"do":"Count fingers, spoons, family members 1–5 slowly.","min":5,"say":"One, two, three — how many?","t":"Counting family"},{"do":"Same rhyme as yesterday, actions, calm finish.","min":6,"say":"Sing with actions, then tidy together.","t":"Rhyme + tidy"}],"safety":"Soft ball only indoors; clear floor first.","safety_gu":"નરમ દડો જ વાપરો.","success":"Names 2 family members; finds circle in real object; waits for ball turn.","title":"My Family & Shapes","title_gu":"મારું કુટુંબ અને આકારો"},{"date":"2026-12-26","day":3,"dont_gu":"પાંદડા તોડો નહીં, ખરેલા જ લો.","goal":"Observe plants/leaves, seed-to-plant order, AB pattern, big line movements.","icon":"🌿","materials":[["🪴","Plant"],["🍃","Fallen leaves"],["💧","Small water cup"],["🔴","Red/blue blocks or caps"],["✏️","Thick crayon + big paper"]],"nanny":[{"gu":"ખરેલા પાંદડા ભેગા કરો","icon":"🍃","min":5,"say":"મોટું પાંદડું, નાનું પાંદડું"},{"gu":"છોડને પાણી આપો","icon":"🪴","min":5,"say":"છોડને પાણી જોઈએ છે"},{"gu":"બીજથી છોડ બનો","icon":"🌱","min":5,"say":"નાના બનો, મોટા થાઓ!"},{"gu":"લાલ, વાદળી, લાલ, વાદળી","icon":"🔴","min":5,"say":"હવે કયો રંગ?"},{"gu":"મોટી લીટી દોરો","icon":"✏️","min":5,"say":"ઊભી લીટી, સૂતી લીટી"}],"parent":[{"do":"Look outside, weather word, stretch like a tree.","min":3,"say":"What is the sky doing? Are trees moving?","t":"Hello + sky"},{"do":"Collect fallen leaves only. Balance/step over cushions indoors if needed.","min":5,"say":"Walk slowly, stop, pick a fallen leaf.","t":"Leaf walk movement"},{"do":"Touch leaf gently, sort leaves big/small or smooth/rough. Pour little water in soil with help.","min":8,"say":"Leaf is green, smooth/rough, big/small. Plant needs sun, water, air, soil.","t":"Plant observation"},{"do":"Order pictures seed/sprout/plant, act growing with arms as leaves.","min":5,"say":"Seed… sprout… plant. Curl small, grow tall!","t":"Seed to plant"},{"do":"Make pattern with blocks. Draw big standing/sleeping/curved lines in air then paper.","min":8,"say":"Red, blue, red, blue — what comes next?","t":"AB pattern + lines"},{"do":"Nature story/rhyme, wash hands, tidy.","min":6,"say":"Thank you, plant. Let us tidy.","t":"Story + tidy"}],"safety":"Look-only for money plant, snake plant, aloe, adenium. Fallen leaves only, wash hands after.","safety_gu":"પછી હાથ ધોવડાવો.","success":"Sorts leaves one way; continues red-blue pattern once; copies a big line.","title":"Plants & Patterns","title_gu":"છોડ અને પેટર્ન"},{"date":"2026-12-27","day":4,"dont_gu":"જવાબ પહેલાં બાળકને અનુમાન કરવા દો.","goal":"Feel wood/plastic/paper/cloth, predict float/sink, listen to sounds.","icon":"💧","materials":[["🥄","Wooden spoon"],["🥤","Plastic cup"],["📄","Paper"],["🧣","Cloth"],["🛁","Shallow water tub"],["🪨","Stone, leaf, cap"]],"nanny":[{"gu":"કપડું, કાગળ, લાકડું અડો","icon":"🧣","min":5,"say":"નરમ છે કે કઠણ?"},{"gu":"પાણીમાં વસ્તુ મૂકો","icon":"💧","min":8,"say":"તરશે કે ડૂબશે?"},{"gu":"પાંદડું તરે છે, પથ્થર ડૂબે છે","icon":"🍃","min":5,"say":"જુઓ, તરે છે!"},{"gu":"આંખો બંધ, અવાજ સાંભળો","icon":"👂","min":5,"say":"શું અવાજ છે?"},{"gu":"સૂકવો અને ગોઠવો","icon":"🧹","min":5,"say":"બહુ સરસ!"}],"parent":[{"do":"Weather/feelings, show tub, set rule: gentle hands.","min":3,"say":"How do you feel? What will we test in water?","t":"Hello + feelings"},{"do":"Instruction game with box and block.","min":5,"say":"Put block IN, take block OUT. Jump, stop!","t":"Movement instructions"},{"do":"Touch each material, describe hard/soft/smooth/rough, say its use.","min":7,"say":"Wood is hard. Cloth is soft. Paper bends.","t":"Material hunt"},{"do":"Predict before each object: leaf, cap, wood, spoon, stone. Sort float/sink piles.","min":9,"say":"Will it float or sink? Let us see!","t":"Float or sink?"},{"do":"30 seconds quiet listening; shake sealed containers, guess loud/soft.","min":5,"say":"Close eyes. What sound is that — loud or soft?","t":"Listening sounds"},{"do":"Dry everything together, story, calm finish.","min":6,"say":"Dry hands, tidy time.","t":"Story + tidy"}],"safety":"Supervise water closely always. Dry floor to prevent slipping.","safety_gu":"પાણી પાસે એકલા ન મૂકો.","success":"Predicts then observes float/sink; uses one material word; names one sound.","title":"Materials: Float & Sink","title_gu":"વસ્તુઓ: તરે કે ડૂબે"},{"date":"2026-12-28","day":5,"dont_gu":"ચક્કર આવે ત્યાં સુધી ફેરવો નહીં.","goal":"Roll/spin/bounce movements, position words in/out up/down near/far, sounds t and p.","icon":"🚗","materials":[["⚽","Ball"],["🚗","Toy car"],["📦","Box"],["🧸","Favourite toy"],["📄","Paper for aeroplane"]],"nanny":[{"gu":"દડો ગબડાવો","icon":"⚽","min":5,"say":"દડો જાય છે!"},{"gu":"ગાડી આગળ-પાછળ","icon":"🚗","min":5,"say":"ઝડપી કે ધીમી?"},{"gu":"રમકડું અંદર, બહાર","icon":"📦","min":5,"say":"અંદર મૂકો, બહાર કાઢો"},{"gu":"ઉપર, નીચે, પાસે, દૂર","icon":"⬆️","min":5,"say":"ઉપર! નીચે!"},{"gu":"વાર્તા + ગોઠવણ","icon":"📖","min":5,"say":"બહુ સરસ!"}],"parent":[{"do":"Weather check with fast/slow arm movements.","min":3,"say":"Sunny or cloudy? Fast wind or slow?","t":"Hello + weather"},{"do":"Copy movements safely in clear space.","min":6,"say":"Roll… spin round and round… bounce up and down!","t":"Move like things"},{"do":"Roll ball, push car, spin toy, bounce ball. Paper aeroplane with adult help.","min":8,"say":"Ball rolls straight. Car goes back and forth. Is it fast or slow?","t":"How things move"},{"do":"Move favourite toy as you say each word; child copies or directs you.","min":7,"say":"Toy IN the box, OUT of the box. UP, DOWN, NEAR, FAR.","t":"Position game"},{"do":"Sound hunt with objects/pictures, revise s/a briefly.","min":5,"say":"t-t-top. p-p-pot. Jump when you hear t!","t":"Sounds t and p"},{"do":"Story/rhyme, tidy, reflection.","min":6,"say":"Slow and calm now.","t":"Story + tidy"}],"safety":"Clear floor, no spinning till dizzy, soft ball only.","safety_gu":"જગ્યા ખાલી રાખો.","success":"Uses one position word; shows fast/slow; hears t or p in a word.","title":"How Things Move","title_gu":"વસ્તુઓ કેવી રીતે ખસે છે"},{"date":"2026-12-29","day":6,"dont_gu":"સાચા પ્રાણી પાછળ દોડો નહીં.","goal":"Pet vs wild animals, where animals live, count 1–5 with one-to-one touch.","icon":"🐶","materials":[["🐶","Toy animals / pictures"],["🧺","Two baskets"],["🧱","Blocks or bottle caps"],["📖","Animal picture book"],["🛋️","Cushion"]],"nanny":[{"gu":"પ્રાણીઓ બતાવો, અવાજ કરો","icon":"🐶","min":5,"say":"કૂતરો કેવો અવાજ કરે?"},{"gu":"કૂતરો ઘરમાં, સિંહ જંગલમાં","icon":"🏠","min":6,"say":"કૂતરો ક્યાં રહે છે?"},{"gu":"માછલી પાણીમાં, પક્ષી ઝાડ પર","icon":"🐟","min":5,"say":"માછલી ક્યાં રહે છે?"},{"gu":"અડીને ગણો: ૧ ૨ ૩ ૪ ૫","icon":"🔢","min":6,"say":"એક, બે, ત્રણ, ચાર, પાંચ!"},{"gu":"વાર્તા, પ્રાણીઓ ગોઠવો","icon":"📖","min":5,"say":"બહુ સરસ!"}],"parent":[{"do":"Weather/feelings, one animal sound together.","min":3,"say":"How do you feel? Which animal sound shall we make?","t":"Hello + feelings"},{"do":"Copy animal movements, stop/go game.","min":5,"say":"Hop like rabbit, stomp like elephant, swim like fish!","t":"Animal movements"},{"do":"Sort toy animals pet/wild into baskets, match each to home picture.","min":8,"say":"Dog lives at home. Lion lives in jungle. Fish lives in water. Bird lives on tree.","t":"Animals and homes"},{"do":"Count animals/blocks touching each once. Empty basket = zero, none.","min":7,"say":"Touch and count: one, two, three, four, five!","t":"Counting 1–5"},{"do":"Happy/sad faces, comfort toy, kind words, sharing practice.","min":5,"say":"How does she feel? What can we do to help?","t":"Kindness talk"},{"do":"Animal story, put animals to bed in basket.","min":6,"say":"Animals sleep now, tidy time.","t":"Story + tidy"}],"safety":"Observe real animals from distance; never chase or handle unknown animals.","safety_gu":"અજાણ્યા પ્રાણીને અડો નહીં.","success":"Matches 2 animals to homes; counts touching each object; imitates animal sound/movement.","title":"Animals, Homes & Counting","title_gu":"પ્રાણીઓ, ઘર અને ગણતરી"}],"note":"Activities mapped to topics in the supplied Cambridge EY-1 curriculum PDF. Not Cambridge-accredited or Cambridge-recommended."}
+{
+ "days": [
+  {
+   "date": "2026-12-24",
+   "day": 1,
+   "dont_gu": "બાળકને દબાણ ન કરો. રમત જેવું રાખો.",
+   "goal": "Name body parts, use senses, compare big/small, hear sounds s and a.",
+   "icon": "👀",
+   "materials": [
+    [
+     "🪞",
+     "Mirror"
+    ],
+    [
+     "🍎",
+     "Apple / fruit"
+    ],
+    [
+     "🔔",
+     "Bell"
+    ],
+    [
+     "🧸",
+     "Soft toy"
+    ],
+    [
+     "🥄",
+     "Big + small spoon"
+    ],
+    [
+     "⚽",
+     "Big + small ball"
+    ]
+   ],
+   "nanny": [
+    {
+     "gu": "અરીસામાં જુઓ",
+     "icon": "🪞",
+     "min": 5,
+     "say": "આંખો જુએ છે, કાન સાંભળે છે"
+    },
+    {
+     "gu": "ફળ સૂંઘો, ઘંટડી સાંભળો",
+     "icon": "👃",
+     "min": 5,
+     "say": "શું સુગંધ આવે છે?"
+    },
+    {
+     "gu": "મોટી ચમચી, નાની ચમચી બતાવો",
+     "icon": "🥄",
+     "min": 5,
+     "say": "મોટી ચમચી આપો"
+    },
+    {
+     "gu": "અવાજ રમત: s અને a",
+     "icon": "🍎",
+     "min": 5,
+     "say": "s-s-sun, a-a-apple"
+    },
+    {
+     "gu": "વાર્તા + બધું ગોઠવો",
+     "icon": "📖",
+     "min": 5,
+     "say": "બહુ સરસ! હવે ગોઠવીએ"
+    }
+   ],
+   "parent": [
+    {
+     "do": "Look outside together. Let child point or say one word. Model: “I feel happy.”",
+     "min": 3,
+     "say": "Good morning! Is it sunny or cloudy? How do you feel — happy, tired or hungry?",
+     "t": "Hello + weather"
+    },
+    {
+     "do": "Stand facing child. Do each action slowly, wait for copy. Praise effort.",
+     "min": 5,
+     "say": "Touch your nose! Touch your ears! Jump, stretch, turn round!",
+     "t": "Movement: copy me"
+    },
+    {
+     "do": "In mirror, point to each part, then use it: smell fruit, hear bell, touch soft toy and rough cloth.",
+     "min": 8,
+     "say": "Eyes see. Ears hear. Nose smells. Mouth tastes. Hands touch.",
+     "t": "Mirror body parts"
+    },
+    {
+     "do": "Put pairs out. Ask big, then small. Line two toys: which is tall, which is short?",
+     "min": 7,
+     "say": "Give me the BIG spoon. Now the small spoon.",
+     "t": "Big and small"
+    },
+    {
+     "do": "Say sound, not letter name. Find objects starting with s, then a. Trace big letter in air.",
+     "min": 6,
+     "say": "s-s-sun. a-a-apple.",
+     "t": "Sounds s and a"
+    },
+    {
+     "do": "Short picture book, child turns pages. Tidy together, calm finish.",
+     "min": 6,
+     "say": "You noticed so much today. Let us put everything back.",
+     "t": "Story + tidy"
+    }
+   ],
+   "safety": "Supervise small objects. No tasting unknown things; smell and touch only.",
+   "safety_gu": "નાની વસ્તુ મોંમાં ન નાખવા દો.",
+   "success": "Names or points to 2–3 body parts; gives big/small correctly once; copies s or a sound.",
+   "title": "Myself & My Senses",
+   "title_gu": "હું અને મારી ઇન્દ્રિયો",
+   "nanny_blocks": [
+    {
+     "title_gu": "નમસ્તે + હવામાન",
+     "icon": "🌤️",
+     "min": 3,
+     "transition_gu": "હવે શરીર હલાવીએ!",
+     "items": [
+      {
+       "icon": "☀️",
+       "label_gu": "સૂરજ",
+       "do_gu": "બારી પાસે ઊભા રહો, સૂરજ તરફ આંગળી બતાવો",
+       "say_gu": "જો, સૂરજ! આજે તડકો છે?"
+      },
+      {
+       "icon": "☁️",
+       "label_gu": "વાદળ",
+       "do_gu": "આકાશમાં વાદળ શોધો, હાથથી ગોળ બતાવો",
+       "say_gu": "વાદળ ક્યાં છે? મને બતાવ"
+      },
+      {
+       "icon": "😊",
+       "label_gu": "લાગણી",
+       "do_gu": "હસતો અને થાકેલો ચહેરો કરી બતાવો",
+       "say_gu": "તું ખુશ છે કે થાક્યો છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "મારી જેમ કરો",
+     "icon": "🤸",
+     "min": 5,
+     "transition_gu": "હવે અરીસા પાસે જઈએ",
+     "items": [
+      {
+       "icon": "👃",
+       "label_gu": "નાક અડો",
+       "do_gu": "પોતાનું નાક અડો, બાળકને કરવા દો",
+       "say_gu": "નાક અડો!"
+      },
+      {
+       "icon": "👂",
+       "label_gu": "કાન અડો",
+       "do_gu": "બંને કાન અડો, ધીમે કરો",
+       "say_gu": "હવે કાન અડો!"
+      },
+      {
+       "icon": "⬆️",
+       "label_gu": "કૂદો",
+       "do_gu": "બે વાર નાનો કૂદકો, હાથ પકડીને",
+       "say_gu": "એક, બે, કૂદો!"
+      },
+      {
+       "icon": "🙆",
+       "label_gu": "હાથ ઊંચા",
+       "do_gu": "હાથ આકાશ તરફ ખેંચો",
+       "say_gu": "હાથ ઊંચા, ઊંચા!"
+      },
+      {
+       "icon": "🔄",
+       "label_gu": "ગોળ ફરો",
+       "do_gu": "ધીમે એક વાર ગોળ ફરો, પછી બેસો",
+       "say_gu": "ગોળ, ગોળ, બેસી જાઓ!"
+      }
+     ]
+    },
+    {
+     "title_gu": "અરીસામાં શરીર",
+     "icon": "🪞",
+     "min": 8,
+     "transition_gu": "હવે મોટું અને નાનું શોધીએ",
+     "items": [
+      {
+       "icon": "👀",
+       "label_gu": "આંખો",
+       "do_gu": "અરીસામાં આંખો બતાવો, પલકારા મારો",
+       "say_gu": "આંખો જુએ છે"
+      },
+      {
+       "icon": "👂",
+       "label_gu": "કાન",
+       "do_gu": "કાન બતાવો, ઘંટડી વગાડો",
+       "say_gu": "કાન સાંભળે છે. ટન ટન!"
+      },
+      {
+       "icon": "👃",
+       "label_gu": "નાક",
+       "do_gu": "ફળ સૂંઘો, બાળકને સૂંઘવા દો",
+       "say_gu": "નાક સૂંઘે છે. સુગંધ આવે છે?"
+      },
+      {
+       "icon": "👄",
+       "label_gu": "મોં",
+       "do_gu": "મોં ખોલો, જીભ બતાવો",
+       "say_gu": "મોં ખાય છે અને બોલે છે"
+      },
+      {
+       "icon": "✋",
+       "label_gu": "હાથ",
+       "do_gu": "નરમ રમકડું અડો",
+       "say_gu": "હાથ અડે છે. નરમ છે?"
+      },
+      {
+       "icon": "🧦",
+       "label_gu": "ખરબચડું",
+       "do_gu": "ખરબચડું કપડું અડો, સરખાવો",
+       "say_gu": "આ ખરબચડું છે"
+      },
+      {
+       "icon": "🦶",
+       "label_gu": "પગ",
+       "do_gu": "પગ હલાવો, ઠપકારો",
+       "say_gu": "પગ ચાલે છે. ઠપ ઠપ!"
+      },
+      {
+       "icon": "💇",
+       "label_gu": "વાળ",
+       "do_gu": "વાળ પર હાથ ફેરવો",
+       "say_gu": "વાળ નરમ છે"
+      }
+     ]
+    },
+    {
+     "title_gu": "મોટું અને નાનું",
+     "icon": "🥄",
+     "min": 7,
+     "transition_gu": "હવે અવાજની રમત",
+     "items": [
+      {
+       "icon": "🥄",
+       "label_gu": "મોટી ચમચી",
+       "do_gu": "બે ચમચી મૂકો, મોટી માંગો",
+       "say_gu": "મોટી ચમચી આપો"
+      },
+      {
+       "icon": "🥄",
+       "label_gu": "નાની ચમચી",
+       "do_gu": "હવે નાની ચમચી માંગો",
+       "say_gu": "હવે નાની ચમચી આપો"
+      },
+      {
+       "icon": "⚽",
+       "label_gu": "મોટો દડો",
+       "do_gu": "મોટો દડો ગબડાવો",
+       "say_gu": "મોટો દડો ગબડે છે"
+      },
+      {
+       "icon": "🎾",
+       "label_gu": "નાનો દડો",
+       "do_gu": "નાનો દડો હાથમાં આપો",
+       "say_gu": "નાનો દડો ક્યાં છે?"
+      },
+      {
+       "icon": "📕",
+       "label_gu": "મોટું પુસ્તક",
+       "do_gu": "મોટું પુસ્તક બતાવો",
+       "say_gu": "આ મોટું પુસ્તક છે"
+      },
+      {
+       "icon": "📗",
+       "label_gu": "નાનું પુસ્તક",
+       "do_gu": "નાનું પુસ્તક બાજુમાં મૂકો",
+       "say_gu": "આ નાનું છે"
+      },
+      {
+       "icon": "🧸",
+       "label_gu": "ઊંચું-નીચું",
+       "do_gu": "બે રમકડાં ઊભા કરો, ઊંચું બતાવો",
+       "say_gu": "કયું ઊંચું છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "અવાજ: s અને a",
+     "icon": "🔤",
+     "min": 6,
+     "transition_gu": "હવે વાર્તા અને ગોઠવણ",
+     "items": [
+      {
+       "icon": "☀️",
+       "label_gu": "s-s-sun",
+       "do_gu": "સૂરજનું ચિત્ર બતાવો, અવાજ બોલો",
+       "say_gu": "s-s-sun"
+      },
+      {
+       "icon": "🐍",
+       "label_gu": "s-s-snake",
+       "do_gu": "હાથ સાપ જેમ હલાવો",
+       "say_gu": "s-s-snake. સસસ!"
+      },
+      {
+       "icon": "🧦",
+       "label_gu": "s-s-sock",
+       "do_gu": "મોજું બતાવો",
+       "say_gu": "s-s-sock"
+      },
+      {
+       "icon": "🍎",
+       "label_gu": "a-a-apple",
+       "do_gu": "સફરજન બતાવો, સૂંઘો",
+       "say_gu": "a-a-apple"
+      },
+      {
+       "icon": "🐜",
+       "label_gu": "a-a-ant",
+       "do_gu": "કીડીનું ચિત્ર બતાવો, આંગળી ચલાવો",
+       "say_gu": "a-a-ant. નાની કીડી"
+      },
+      {
+       "icon": "✍️",
+       "label_gu": "હવામાં અક્ષર",
+       "do_gu": "હવામાં મોટો s અને a દોરો",
+       "say_gu": "મારી સાથે દોરો"
+      }
+     ]
+    },
+    {
+     "title_gu": "વાર્તા + ગોઠવણ",
+     "icon": "📖",
+     "min": 6,
+     "transition_gu": "આજનું કામ પૂરું!",
+     "items": [
+      {
+       "icon": "📖",
+       "label_gu": "પુસ્તક ખોલો",
+       "do_gu": "બાળકને પુસ્તક પકડવા દો",
+       "say_gu": "પુસ્તક ખોલીએ"
+      },
+      {
+       "icon": "🖼️",
+       "label_gu": "ચિત્ર બતાવો",
+       "do_gu": "એક ચિત્ર પર આંગળી મૂકો",
+       "say_gu": "આ શું છે?"
+      },
+      {
+       "icon": "👉",
+       "label_gu": "પાનું ફેરવો",
+       "do_gu": "બાળકને પાનું ફેરવવા દો",
+       "say_gu": "હવે તું પાનું ફેરવ"
+      },
+      {
+       "icon": "❓",
+       "label_gu": "પ્રશ્ન",
+       "do_gu": "એક સરળ પ્રશ્ન પૂછો, રાહ જુઓ",
+       "say_gu": "તને શું ગમ્યું?"
+      },
+      {
+       "icon": "🧺",
+       "label_gu": "ગોઠવો",
+       "do_gu": "વસ્તુઓ ટોપલીમાં મૂકો સાથે મળીને",
+       "say_gu": "એક, બે, ટોપલીમાં મૂકો"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "શાબાશ",
+       "do_gu": "તાળી પાડો, હસો",
+       "say_gu": "બહુ સરસ! આજે પૂરું"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "day": 2,
+   "dont_gu": "આકારના નામ યાદ કરાવવા દબાણ ન કરો.",
+   "goal": "Name family members, find circle/square/triangle/rectangle, ball turn-taking.",
+   "icon": "⭕",
+   "materials": [
+    [
+     "📷",
+     "Family photos"
+    ],
+    [
+     "⚽",
+     "Soft ball"
+    ],
+    [
+     "🍽️",
+     "Round plate"
+    ],
+    [
+     "📱",
+     "Phone/book (rectangle)"
+    ],
+    [
+     "🧱",
+     "Blocks"
+    ]
+   ],
+   "nanny": [
+    {
+     "gu": "કુટુંબના ફોટા જુઓ",
+     "icon": "📷",
+     "min": 5,
+     "say": "આ કોણ છે?"
+    },
+    {
+     "gu": "દડો ફેંકો, વારો રાખો",
+     "icon": "⚽",
+     "min": 5,
+     "say": "તારો વારો, મારો વારો"
+    },
+    {
+     "gu": "ગોળ વસ્તુ શોધો",
+     "icon": "⭕",
+     "min": 5,
+     "say": "થાળી ગોળ છે"
+    },
+    {
+     "gu": "ત્રિકોણ, ચોરસ શોધો",
+     "icon": "🔺",
+     "min": 5,
+     "say": "આ કયો આકાર છે?"
+    },
+    {
+     "gu": "ગીત + ગોઠવણ",
+     "icon": "🎵",
+     "min": 5,
+     "say": "બહુ સરસ!"
+    }
+   ],
+   "parent": [
+    {
+     "do": "Weather check, feelings word, sit with family photos.",
+     "min": 3,
+     "say": "How do you feel today? Who will we see in photos?",
+     "t": "Hello + feelings"
+    },
+    {
+     "do": "Sit opposite, roll ball, wait each turn. Then throw/catch gently.",
+     "min": 5,
+     "say": "Roll to me… stop… go! Your turn, my turn.",
+     "t": "Ball turns"
+    },
+    {
+     "do": "Name each person. Count people in one photo touching each face.",
+     "min": 8,
+     "say": "Who is this? Who cooks? Who plays with you? Who do you hug?",
+     "t": "Family talk"
+    },
+    {
+     "do": "Hunt shapes at home. Sort blocks by shape. Make shape with sticks/dough.",
+     "min": 8,
+     "say": "Plate is round like a circle. Door is rectangle. Find a triangle!",
+     "t": "Shape hunt"
+    },
+    {
+     "do": "Count fingers, spoons, family members 1–5 slowly.",
+     "min": 5,
+     "say": "One, two, three — how many?",
+     "t": "Counting family"
+    },
+    {
+     "do": "Same rhyme as yesterday, actions, calm finish.",
+     "min": 6,
+     "say": "Sing with actions, then tidy together.",
+     "t": "Rhyme + tidy"
+    }
+   ],
+   "safety": "Soft ball only indoors; clear floor first.",
+   "safety_gu": "નરમ દડો જ વાપરો.",
+   "success": "Names 2 family members; finds circle in real object; waits for ball turn.",
+   "title": "My Family & Shapes",
+   "title_gu": "મારું કુટુંબ અને આકારો",
+   "nanny_blocks": [
+    {
+     "title_gu": "નમસ્તે + લાગણી",
+     "icon": "😊",
+     "min": 3,
+     "transition_gu": "હવે દડાની રમત",
+     "items": [
+      {
+       "icon": "☀️",
+       "label_gu": "હવામાન",
+       "do_gu": "બારી બહાર જુઓ",
+       "say_gu": "આજે તડકો છે કે વાદળ?"
+      },
+      {
+       "icon": "😊",
+       "label_gu": "ખુશ",
+       "do_gu": "હસતો ચહેરો બતાવો",
+       "say_gu": "હું ખુશ છું. તું?"
+      },
+      {
+       "icon": "😴",
+       "label_gu": "થાક",
+       "do_gu": "બગાસું ખાવાનો અભિનય કરો",
+       "say_gu": "થાક લાગ્યો છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "દડો: વારો રાખો",
+     "icon": "⚽",
+     "min": 5,
+     "transition_gu": "હવે કુટુંબના ફોટા જોઈએ",
+     "items": [
+      {
+       "icon": "⚽",
+       "label_gu": "ગબડાવો",
+       "do_gu": "બેસીને દડો ધીમે ગબડાવો",
+       "say_gu": "દડો તારી પાસે આવે છે"
+      },
+      {
+       "icon": "🙌",
+       "label_gu": "પકડો",
+       "do_gu": "દડો પકડીને બતાવો",
+       "say_gu": "પકડ્યો! હવે મારો વારો"
+      },
+      {
+       "icon": "🏐",
+       "label_gu": "ફેંકો",
+       "do_gu": "નજીકથી ધીમે ફેંકો",
+       "say_gu": "તારો વારો, ફેંક!"
+      },
+      {
+       "icon": "🦶",
+       "label_gu": "લાત મારો",
+       "do_gu": "દડાને હળવી લાત મારો",
+       "say_gu": "પગથી લાત મારો"
+      },
+      {
+       "icon": "✋",
+       "label_gu": "અટકો-જાઓ",
+       "do_gu": "હાથ બતાવી અટકાવો, પછી જવા દો",
+       "say_gu": "અટકો! ... જાઓ!"
+      }
+     ]
+    },
+    {
+     "title_gu": "મારું કુટુંબ",
+     "icon": "📷",
+     "min": 8,
+     "transition_gu": "હવે આકાર શોધીએ",
+     "items": [
+      {
+       "icon": "👩",
+       "label_gu": "મમ્મી",
+       "do_gu": "ફોટામાં મમ્મી બતાવો",
+       "say_gu": "આ મમ્મી છે"
+      },
+      {
+       "icon": "👨",
+       "label_gu": "પપ્પા",
+       "do_gu": "ફોટામાં પપ્પા બતાવો",
+       "say_gu": "આ પપ્પા છે"
+      },
+      {
+       "icon": "👴",
+       "label_gu": "દાદા",
+       "do_gu": "દાદા બતાવો, નમસ્તે કરો",
+       "say_gu": "દાદાને નમસ્તે"
+      },
+      {
+       "icon": "👵",
+       "label_gu": "દાદી",
+       "do_gu": "દાદી બતાવો",
+       "say_gu": "આ દાદી છે"
+      },
+      {
+       "icon": "👦",
+       "label_gu": "ભાઈ/બહેન",
+       "do_gu": "ભાઈ કે બહેન બતાવો",
+       "say_gu": "આ કોણ છે?"
+      },
+      {
+       "icon": "👶",
+       "label_gu": "હું",
+       "do_gu": "બાળકનો ફોટો બતાવો",
+       "say_gu": "આ તું છે!"
+      },
+      {
+       "icon": "🤗",
+       "label_gu": "ભેટો",
+       "do_gu": "ફોટાને ભેટવાનો અભિનય",
+       "say_gu": "કોને ભેટવું ગમે છે?"
+      },
+      {
+       "icon": "🍳",
+       "label_gu": "કોણ શું કરે",
+       "do_gu": "રસોઈ/રમતનો અભિનય કરો",
+       "say_gu": "મમ્મી શું બનાવે છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "આકાર શોધો",
+     "icon": "⭕",
+     "min": 8,
+     "transition_gu": "હવે ગણતરી કરીએ",
+     "items": [
+      {
+       "icon": "⭕",
+       "label_gu": "ગોળ થાળી",
+       "do_gu": "થાળી પર આંગળી ગોળ ફેરવો",
+       "say_gu": "થાળી ગોળ છે"
+      },
+      {
+       "icon": "⚽",
+       "label_gu": "ગોળ દડો",
+       "do_gu": "દડો બતાવો",
+       "say_gu": "દડો પણ ગોળ છે"
+      },
+      {
+       "icon": "🟦",
+       "label_gu": "ચોરસ બ્લોક",
+       "do_gu": "બ્લોકની ચાર બાજુ ગણો",
+       "say_gu": "એક, બે, ત્રણ, ચાર બાજુ"
+      },
+      {
+       "icon": "🪟",
+       "label_gu": "ચોરસ બારી",
+       "do_gu": "બારી કે ટાઇલ બતાવો",
+       "say_gu": "બારી ચોરસ છે"
+      },
+      {
+       "icon": "🔺",
+       "label_gu": "ત્રિકોણ",
+       "do_gu": "ત્રિકોણ ચિત્ર/સમોસું બતાવો",
+       "say_gu": "ત્રિકોણને ત્રણ ખૂણા"
+      },
+      {
+       "icon": "🏠",
+       "label_gu": "ઘરની છત",
+       "do_gu": "છતનો ત્રિકોણ હાથથી બનાવો",
+       "say_gu": "છત ત્રિકોણ જેવી છે"
+      },
+      {
+       "icon": "🚪",
+       "label_gu": "લંબચોરસ બારણું",
+       "do_gu": "બારણું બતાવો",
+       "say_gu": "બારણું લાંબું છે"
+      },
+      {
+       "icon": "📱",
+       "label_gu": "લંબચોરસ પુસ્તક",
+       "do_gu": "પુસ્તક બતાવો, બાજુ ફેરવો",
+       "say_gu": "પુસ્તક લંબચોરસ છે"
+      }
+     ]
+    },
+    {
+     "title_gu": "ગણતરી ૧-૫",
+     "icon": "🔢",
+     "min": 5,
+     "transition_gu": "હવે ગીત અને ગોઠવણ",
+     "items": [
+      {
+       "icon": "☝️",
+       "label_gu": "એક",
+       "do_gu": "એક આંગળી બતાવો",
+       "say_gu": "એક!"
+      },
+      {
+       "icon": "✌️",
+       "label_gu": "બે",
+       "do_gu": "બે આંગળી બતાવો",
+       "say_gu": "બે!"
+      },
+      {
+       "icon": "🧱",
+       "label_gu": "ત્રણ બ્લોક",
+       "do_gu": "ત્રણ બ્લોક ગણો અડીને",
+       "say_gu": "એક, બે, ત્રણ"
+      },
+      {
+       "icon": "🥄",
+       "label_gu": "ચાર ચમચી",
+       "do_gu": "ચાર ચમચી ગણો",
+       "say_gu": "એક, બે, ત્રણ, ચાર"
+      },
+      {
+       "icon": "👨‍👩‍👧",
+       "label_gu": "પાંચ લોકો",
+       "do_gu": "ફોટામાં પાંચ લોકો ગણો",
+       "say_gu": "પાંચ! બહુ સરસ"
+      }
+     ]
+    },
+    {
+     "title_gu": "ગીત + ગોઠવણ",
+     "icon": "🎵",
+     "min": 6,
+     "transition_gu": "આજનું કામ પૂરું!",
+     "items": [
+      {
+       "icon": "🎵",
+       "label_gu": "ગીત ગાઓ",
+       "do_gu": "જાણીતું ગીત ધીમે ગાઓ",
+       "say_gu": "મારી સાથે ગાઓ"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "તાળી",
+       "do_gu": "ગીત સાથે તાળી પાડો",
+       "say_gu": "તાળી, તાળી!"
+      },
+      {
+       "icon": "🙆",
+       "label_gu": "હાથ હલાવો",
+       "do_gu": "ગીતના અભિનય કરો",
+       "say_gu": "હાથ ઉપર, હાથ નીચે"
+      },
+      {
+       "icon": "🧺",
+       "label_gu": "ગોઠવો",
+       "do_gu": "દડો અને બ્લોક ટોપલીમાં",
+       "say_gu": "બધું ટોપલીમાં મૂકો"
+      },
+      {
+       "icon": "📷",
+       "label_gu": "ફોટા મૂકો",
+       "do_gu": "ફોટા સાચવીને મૂકો",
+       "say_gu": "ફોટા અહીં મૂકીએ"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "શાબાશ",
+       "do_gu": "તાળી અને હસો",
+       "say_gu": "બહુ સરસ! આજે પૂરું"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "day": 3,
+   "dont_gu": "પાંદડા તોડો નહીં, ખરેલા જ લો.",
+   "goal": "Observe plants/leaves, seed-to-plant order, AB pattern, big line movements.",
+   "icon": "🌿",
+   "materials": [
+    [
+     "🪴",
+     "Plant"
+    ],
+    [
+     "🍃",
+     "Fallen leaves"
+    ],
+    [
+     "💧",
+     "Small water cup"
+    ],
+    [
+     "🔴",
+     "Red/blue blocks or caps"
+    ],
+    [
+     "✏️",
+     "Thick crayon + big paper"
+    ]
+   ],
+   "nanny": [
+    {
+     "gu": "ખરેલા પાંદડા ભેગા કરો",
+     "icon": "🍃",
+     "min": 5,
+     "say": "મોટું પાંદડું, નાનું પાંદડું"
+    },
+    {
+     "gu": "છોડને પાણી આપો",
+     "icon": "🪴",
+     "min": 5,
+     "say": "છોડને પાણી જોઈએ છે"
+    },
+    {
+     "gu": "બીજથી છોડ બનો",
+     "icon": "🌱",
+     "min": 5,
+     "say": "નાના બનો, મોટા થાઓ!"
+    },
+    {
+     "gu": "લાલ, વાદળી, લાલ, વાદળી",
+     "icon": "🔴",
+     "min": 5,
+     "say": "હવે કયો રંગ?"
+    },
+    {
+     "gu": "મોટી લીટી દોરો",
+     "icon": "✏️",
+     "min": 5,
+     "say": "ઊભી લીટી, સૂતી લીટી"
+    }
+   ],
+   "parent": [
+    {
+     "do": "Look outside, weather word, stretch like a tree.",
+     "min": 3,
+     "say": "What is the sky doing? Are trees moving?",
+     "t": "Hello + sky"
+    },
+    {
+     "do": "Collect fallen leaves only. Balance/step over cushions indoors if needed.",
+     "min": 5,
+     "say": "Walk slowly, stop, pick a fallen leaf.",
+     "t": "Leaf walk movement"
+    },
+    {
+     "do": "Touch leaf gently, sort leaves big/small or smooth/rough. Pour little water in soil with help.",
+     "min": 8,
+     "say": "Leaf is green, smooth/rough, big/small. Plant needs sun, water, air, soil.",
+     "t": "Plant observation"
+    },
+    {
+     "do": "Order pictures seed/sprout/plant, act growing with arms as leaves.",
+     "min": 5,
+     "say": "Seed… sprout… plant. Curl small, grow tall!",
+     "t": "Seed to plant"
+    },
+    {
+     "do": "Make pattern with blocks. Draw big standing/sleeping/curved lines in air then paper.",
+     "min": 8,
+     "say": "Red, blue, red, blue — what comes next?",
+     "t": "AB pattern + lines"
+    },
+    {
+     "do": "Nature story/rhyme, wash hands, tidy.",
+     "min": 6,
+     "say": "Thank you, plant. Let us tidy.",
+     "t": "Story + tidy"
+    }
+   ],
+   "safety": "Look-only for money plant, snake plant, aloe, adenium. Fallen leaves only, wash hands after.",
+   "safety_gu": "પછી હાથ ધોવડાવો.",
+   "success": "Sorts leaves one way; continues red-blue pattern once; copies a big line.",
+   "title": "Plants & Patterns",
+   "title_gu": "છોડ અને પેટર્ન",
+   "nanny_blocks": [
+    {
+     "title_gu": "નમસ્તે + આકાશ",
+     "icon": "🌤️",
+     "min": 3,
+     "transition_gu": "હવે પાંદડાં પાસે ચાલીએ",
+     "items": [
+      {
+       "icon": "☀️",
+       "label_gu": "સૂરજ",
+       "do_gu": "આકાશ તરફ બતાવો",
+       "say_gu": "સૂરજ ક્યાં છે?"
+      },
+      {
+       "icon": "🌳",
+       "label_gu": "ઝાડ",
+       "do_gu": "ઝાડના પાંદડાં હલતા બતાવો",
+       "say_gu": "પાંદડાં હલે છે"
+      },
+      {
+       "icon": "😊",
+       "label_gu": "લાગણી",
+       "do_gu": "ચહેરો બતાવો",
+       "say_gu": "આજે કેવું લાગે છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "પાંદડાં ચાલ",
+     "icon": "🍃",
+     "min": 5,
+     "transition_gu": "હવે છોડને ધ્યાનથી જોઈએ",
+     "items": [
+      {
+       "icon": "🚶",
+       "label_gu": "ધીમે ચાલો",
+       "do_gu": "છોડ પાસે ધીમે ચાલો",
+       "say_gu": "ધીમે, ધીમે ચાલો"
+      },
+      {
+       "icon": "🍃",
+       "label_gu": "પાંદડું શોધો",
+       "do_gu": "પડેલું પાંદડું ઉપાડો",
+       "say_gu": "પાંદડું મળ્યું!"
+      },
+      {
+       "icon": "⬆️",
+       "label_gu": "ઊંચું ઝાડ",
+       "do_gu": "હાથ ઊંચા કરી ઝાડ બતાવો",
+       "say_gu": "ઝાડ બહુ ઊંચું છે"
+      },
+      {
+       "icon": "🐜",
+       "label_gu": "નાની કીડી",
+       "do_gu": "જમીન પર કીડી શોધો, અડો નહીં",
+       "say_gu": "જો, નાની કીડી ચાલે છે"
+      },
+      {
+       "icon": "🪑",
+       "label_gu": "બેસો",
+       "do_gu": "છોડ સામે બેસો",
+       "say_gu": "હવે બેસીને જોઈએ"
+      }
+     ]
+    },
+    {
+     "title_gu": "છોડ જુઓ",
+     "icon": "🪴",
+     "min": 8,
+     "transition_gu": "હવે બીજથી છોડની વાર્તા",
+     "items": [
+      {
+       "icon": "🍃",
+       "label_gu": "પાંદડું",
+       "do_gu": "પાંદડાનો રંગ બતાવો",
+       "say_gu": "પાંદડું લીલું છે"
+      },
+      {
+       "icon": "🌿",
+       "label_gu": "ડાળી",
+       "do_gu": "ડાળી બતાવો, હળવેથી અડો",
+       "say_gu": "આ ડાળી છે"
+      },
+      {
+       "icon": "🌸",
+       "label_gu": "ફૂલ",
+       "do_gu": "ફૂલ સૂંઘો, તોડો નહીં",
+       "say_gu": "ફૂલની સુગંધ આવે છે?"
+      },
+      {
+       "icon": "🟤",
+       "label_gu": "માટી",
+       "do_gu": "માટી બતાવો, હાથ ધોવા યાદ રાખો",
+       "say_gu": "છોડ માટીમાં ઊગે છે"
+      },
+      {
+       "icon": "💧",
+       "label_gu": "પાણી",
+       "do_gu": "થોડું પાણી રેડો સાથે મળીને",
+       "say_gu": "છોડને પાણી જોઈએ"
+      },
+      {
+       "icon": "☀️",
+       "label_gu": "તડકો",
+       "do_gu": "સૂરજ તરફ બતાવો",
+       "say_gu": "છોડને તડકો જોઈએ"
+      },
+      {
+       "icon": "🌬️",
+       "label_gu": "હવા",
+       "do_gu": "હવા મોં પર અનુભવો",
+       "say_gu": "છોડને હવા જોઈએ"
+      },
+      {
+       "icon": "🍂",
+       "label_gu": "મોટું-નાનું પાંદડું",
+       "do_gu": "બે પાંદડાં સરખાવો",
+       "say_gu": "કયું પાંદડું મોટું છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "બીજથી છોડ",
+     "icon": "🌱",
+     "min": 5,
+     "transition_gu": "હવે પેટર્ન અને લીટી",
+     "items": [
+      {
+       "icon": "🫘",
+       "label_gu": "બીજ",
+       "do_gu": "મોટું બીજ હાથમાં બતાવો",
+       "say_gu": "આ નાનું બીજ છે"
+      },
+      {
+       "icon": "🌱",
+       "label_gu": "અંકુર",
+       "do_gu": "નાનો અંકુર/ચિત્ર બતાવો",
+       "say_gu": "બીજમાંથી અંકુર નીકળ્યો"
+      },
+      {
+       "icon": "🪴",
+       "label_gu": "નાનો છોડ",
+       "do_gu": "નાનો છોડ બતાવો",
+       "say_gu": "હવે નાનો છોડ થયો"
+      },
+      {
+       "icon": "🌳",
+       "label_gu": "મોટું ઝાડ",
+       "do_gu": "મોટું ઝાડ બતાવો, હાથ ફેલાવો",
+       "say_gu": "પછી મોટું ઝાડ થાય"
+      },
+      {
+       "icon": "🧎",
+       "label_gu": "અભિનય",
+       "do_gu": "નાના થઈ બેસો, ધીમે ઊભા થઈ હાથ ફેલાવો",
+       "say_gu": "બીજ... છોડ... ઝાડ!"
+      }
+     ]
+    },
+    {
+     "title_gu": "પેટર્ન + લીટી",
+     "icon": "🔴",
+     "min": 8,
+     "transition_gu": "હવે વાર્તા અને ગોઠવણ",
+     "items": [
+      {
+       "icon": "🔴",
+       "label_gu": "લાલ",
+       "do_gu": "લાલ બ્લોક મૂકો",
+       "say_gu": "લાલ"
+      },
+      {
+       "icon": "🔵",
+       "label_gu": "વાદળી",
+       "do_gu": "વાદળી બ્લોક બાજુમાં",
+       "say_gu": "વાદળી"
+      },
+      {
+       "icon": "🔴",
+       "label_gu": "ફરી લાલ",
+       "do_gu": "ફરી લાલ મૂકો",
+       "say_gu": "હવે શું આવશે? લાલ!"
+      },
+      {
+       "icon": "🔵",
+       "label_gu": "ફરી વાદળી",
+       "do_gu": "બાળકને વાદળી મૂકવા દો",
+       "say_gu": "તું મૂક, વાદળી"
+      },
+      {
+       "icon": "│",
+       "label_gu": "ઊભી લીટી",
+       "do_gu": "હવામાં ઊભી લીટી દોરો",
+       "say_gu": "ઊભી લીટી, ઉપરથી નીચે"
+      },
+      {
+       "icon": "─",
+       "label_gu": "આડી લીટી",
+       "do_gu": "હવામાં આડી લીટી દોરો",
+       "say_gu": "આડી લીટી, સૂતેલી"
+      },
+      {
+       "icon": "╱",
+       "label_gu": "ત્રાંસી લીટી",
+       "do_gu": "ત્રાંસી લીટી દોરો",
+       "say_gu": "ત્રાંસી લીટી"
+      },
+      {
+       "icon": "〰️",
+       "label_gu": "વળાંક",
+       "do_gu": "મોજાં જેવો વળાંક દોરો",
+       "say_gu": "ગોળ વળાંક"
+      }
+     ]
+    },
+    {
+     "title_gu": "વાર્તા + ગોઠવણ",
+     "icon": "📖",
+     "min": 6,
+     "transition_gu": "આજનું કામ પૂરું!",
+     "items": [
+      {
+       "icon": "📖",
+       "label_gu": "પુસ્તક ખોલો",
+       "do_gu": "બાળકને પકડવા દો",
+       "say_gu": "વાર્તા શરૂ કરીએ"
+      },
+      {
+       "icon": "🌳",
+       "label_gu": "ચિત્ર",
+       "do_gu": "ઝાડ/પ્રાણીનું ચિત્ર બતાવો",
+       "say_gu": "આ શું છે?"
+      },
+      {
+       "icon": "👉",
+       "label_gu": "પાનું ફેરવો",
+       "do_gu": "બાળકને ફેરવવા દો",
+       "say_gu": "હવે તું ફેરવ"
+      },
+      {
+       "icon": "🧼",
+       "label_gu": "હાથ ધોવો",
+       "do_gu": "માટી પછી હાથ ધોવો",
+       "say_gu": "હાથ સાફ કરીએ"
+      },
+      {
+       "icon": "🧺",
+       "label_gu": "ગોઠવો",
+       "do_gu": "બ્લોક ટોપલીમાં મૂકો",
+       "say_gu": "એક, બે, ગોઠવો"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "શાબાશ",
+       "do_gu": "તાળી પાડો",
+       "say_gu": "બહુ સરસ! આજે પૂરું"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "day": 4,
+   "dont_gu": "જવાબ પહેલાં બાળકને અનુમાન કરવા દો.",
+   "goal": "Feel wood/plastic/paper/cloth, predict float/sink, listen to sounds.",
+   "icon": "💧",
+   "materials": [
+    [
+     "🥄",
+     "Wooden spoon"
+    ],
+    [
+     "🥤",
+     "Plastic cup"
+    ],
+    [
+     "📄",
+     "Paper"
+    ],
+    [
+     "🧣",
+     "Cloth"
+    ],
+    [
+     "🛁",
+     "Shallow water tub"
+    ],
+    [
+     "🪨",
+     "Stone, leaf, cap"
+    ]
+   ],
+   "nanny": [
+    {
+     "gu": "કપડું, કાગળ, લાકડું અડો",
+     "icon": "🧣",
+     "min": 5,
+     "say": "નરમ છે કે કઠણ?"
+    },
+    {
+     "gu": "પાણીમાં વસ્તુ મૂકો",
+     "icon": "💧",
+     "min": 8,
+     "say": "તરશે કે ડૂબશે?"
+    },
+    {
+     "gu": "પાંદડું તરે છે, પથ્થર ડૂબે છે",
+     "icon": "🍃",
+     "min": 5,
+     "say": "જુઓ, તરે છે!"
+    },
+    {
+     "gu": "આંખો બંધ, અવાજ સાંભળો",
+     "icon": "👂",
+     "min": 5,
+     "say": "શું અવાજ છે?"
+    },
+    {
+     "gu": "સૂકવો અને ગોઠવો",
+     "icon": "🧹",
+     "min": 5,
+     "say": "બહુ સરસ!"
+    }
+   ],
+   "parent": [
+    {
+     "do": "Weather/feelings, show tub, set rule: gentle hands.",
+     "min": 3,
+     "say": "How do you feel? What will we test in water?",
+     "t": "Hello + feelings"
+    },
+    {
+     "do": "Instruction game with box and block.",
+     "min": 5,
+     "say": "Put block IN, take block OUT. Jump, stop!",
+     "t": "Movement instructions"
+    },
+    {
+     "do": "Touch each material, describe hard/soft/smooth/rough, say its use.",
+     "min": 7,
+     "say": "Wood is hard. Cloth is soft. Paper bends.",
+     "t": "Material hunt"
+    },
+    {
+     "do": "Predict before each object: leaf, cap, wood, spoon, stone. Sort float/sink piles.",
+     "min": 9,
+     "say": "Will it float or sink? Let us see!",
+     "t": "Float or sink?"
+    },
+    {
+     "do": "30 seconds quiet listening; shake sealed containers, guess loud/soft.",
+     "min": 5,
+     "say": "Close eyes. What sound is that — loud or soft?",
+     "t": "Listening sounds"
+    },
+    {
+     "do": "Dry everything together, story, calm finish.",
+     "min": 6,
+     "say": "Dry hands, tidy time.",
+     "t": "Story + tidy"
+    }
+   ],
+   "safety": "Supervise water closely always. Dry floor to prevent slipping.",
+   "safety_gu": "પાણી પાસે એકલા ન મૂકો.",
+   "success": "Predicts then observes float/sink; uses one material word; names one sound.",
+   "title": "Materials: Float & Sink",
+   "title_gu": "વસ્તુઓ: તરે કે ડૂબે",
+   "nanny_blocks": [
+    {
+     "title_gu": "નમસ્તે + લાગણી",
+     "icon": "😊",
+     "min": 3,
+     "transition_gu": "હવે શરીર હલાવીએ",
+     "items": [
+      {
+       "icon": "🌤️",
+       "label_gu": "હવામાન",
+       "do_gu": "બારી બહાર જુઓ",
+       "say_gu": "આજે હવામાન કેવું છે?"
+      },
+      {
+       "icon": "😊",
+       "label_gu": "ખુશ",
+       "do_gu": "હસો, બાળકને હસવા દો",
+       "say_gu": "હું ખુશ છું"
+      },
+      {
+       "icon": "💧",
+       "label_gu": "પાણી",
+       "do_gu": "પાણી પીવડાવો",
+       "say_gu": "પાણી પીવું છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "સૂચના રમત",
+     "icon": "🤸",
+     "min": 5,
+     "transition_gu": "હવે વસ્તુઓ શોધીએ",
+     "items": [
+      {
+       "icon": "👃",
+       "label_gu": "નાક અડો",
+       "do_gu": "સૂચના આપો, રાહ જુઓ",
+       "say_gu": "નાક અડો!"
+      },
+      {
+       "icon": "🧱",
+       "label_gu": "બ્લોક અંદર",
+       "do_gu": "બ્લોક ડબ્બામાં મૂકો",
+       "say_gu": "બ્લોક અંદર મૂકો"
+      },
+      {
+       "icon": "🧱",
+       "label_gu": "બ્લોક બહાર",
+       "do_gu": "બ્લોક બહાર કાઢો",
+       "say_gu": "હવે બહાર કાઢો"
+      },
+      {
+       "icon": "⬆️",
+       "label_gu": "કૂદો",
+       "do_gu": "બે કૂદકા",
+       "say_gu": "એક, બે, કૂદો!"
+      },
+      {
+       "icon": "🪑",
+       "label_gu": "બેસો",
+       "do_gu": "શાંતિથી બેસો",
+       "say_gu": "હવે બેસી જાઓ"
+      }
+     ]
+    },
+    {
+     "title_gu": "વસ્તુઓ ઓળખો",
+     "icon": "🧺",
+     "min": 7,
+     "transition_gu": "હવે પાણીમાં તરે કે ડૂબે",
+     "items": [
+      {
+       "icon": "🪵",
+       "label_gu": "લાકડું",
+       "do_gu": "લાકડાની ચમચી અડો",
+       "say_gu": "આ લાકડું છે, કઠણ છે"
+      },
+      {
+       "icon": "🥤",
+       "label_gu": "પ્લાસ્ટિક",
+       "do_gu": "પ્લાસ્ટિક કપ અડો",
+       "say_gu": "આ પ્લાસ્ટિક છે, હલકું છે"
+      },
+      {
+       "icon": "📄",
+       "label_gu": "કાગળ",
+       "do_gu": "કાગળ હલાવો, અવાજ સાંભળો",
+       "say_gu": "કાગળ પાતળો છે"
+      },
+      {
+       "icon": "🧣",
+       "label_gu": "કપડું",
+       "do_gu": "કપડું ગાલે અડો",
+       "say_gu": "કપડું નરમ છે"
+      },
+      {
+       "icon": "🥄",
+       "label_gu": "ધાતુ",
+       "do_gu": "ધાતુની ચમચી ઠંડી લાગે છે",
+       "say_gu": "ચમચી ઠંડી છે"
+      },
+      {
+       "icon": "🪟",
+       "label_gu": "કાચ",
+       "do_gu": "બારીનો કાચ બતાવો, અડો નહીં જોરથી",
+       "say_gu": "કાચમાંથી દેખાય છે"
+      },
+      {
+       "icon": "🎈",
+       "label_gu": "રબર",
+       "do_gu": "દડો દબાવો",
+       "say_gu": "દડો નરમ અને ઉછળે છે"
+      }
+     ]
+    },
+    {
+     "title_gu": "તરે કે ડૂબે?",
+     "icon": "💧",
+     "min": 9,
+     "transition_gu": "હવે અવાજ સાંભળીએ",
+     "items": [
+      {
+       "icon": "🍃",
+       "label_gu": "પાંદડું",
+       "do_gu": "પહેલા પૂછો, પછી પાણીમાં મૂકો",
+       "say_gu": "પાંદડું તરશે કે ડૂબશે? તર્યું!"
+      },
+      {
+       "icon": "🧢",
+       "label_gu": "ઢાંકણું",
+       "do_gu": "પ્લાસ્ટિક ઢાંકણું મૂકો",
+       "say_gu": "ઢાંકણું તરે છે"
+      },
+      {
+       "icon": "🪵",
+       "label_gu": "લાકડાનો ટુકડો",
+       "do_gu": "લાકડું મૂકો",
+       "say_gu": "લાકડું તરે છે"
+      },
+      {
+       "icon": "🥄",
+       "label_gu": "ચમચી",
+       "do_gu": "ધાતુની ચમચી મૂકો",
+       "say_gu": "ચમચી ડૂબી ગઈ!"
+      },
+      {
+       "icon": "🪨",
+       "label_gu": "પથ્થર",
+       "do_gu": "નાનો પથ્થર ધીમે મૂકો",
+       "say_gu": "પથ્થર ડૂબે છે, ભારે છે"
+      },
+      {
+       "icon": "⚽",
+       "label_gu": "દડો",
+       "do_gu": "નાનો દડો મૂકો",
+       "say_gu": "દડો તરે છે"
+      },
+      {
+       "icon": "📄",
+       "label_gu": "કાગળ",
+       "do_gu": "કાગળ મૂકો, ભીનો થતો જુઓ",
+       "say_gu": "કાગળ ભીનો થઈ ગયો"
+      },
+      {
+       "icon": "🔑",
+       "label_gu": "ચાવી",
+       "do_gu": "ચાવી મૂકો (મોટા સાથે)",
+       "say_gu": "ચાવી ડૂબી ગઈ"
+      },
+      {
+       "icon": "🍃",
+       "label_gu": "પાંદડા પર ભાર",
+       "do_gu": "તરતા પાંદડા પર નાની વસ્તુ મૂકો",
+       "say_gu": "હજી તરે છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "અવાજ સાંભળો",
+     "icon": "🔔",
+     "min": 5,
+     "transition_gu": "હવે વાર્તા અને ગોઠવણ",
+     "items": [
+      {
+       "icon": "🔔",
+       "label_gu": "ઘંટડી",
+       "do_gu": "ઘંટડી વગાડો",
+       "say_gu": "ટન ટન! કયો અવાજ?"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "તાળી",
+       "do_gu": "તાળી પાડો",
+       "say_gu": "તાળીનો અવાજ"
+      },
+      {
+       "icon": "🥄",
+       "label_gu": "ચમચી અવાજ",
+       "do_gu": "બે ચમચી અથડાવો ધીમે",
+       "say_gu": "ટિન ટિન!"
+      },
+      {
+       "icon": "💧",
+       "label_gu": "પાણી",
+       "do_gu": "પાણી રેડવાનો અવાજ",
+       "say_gu": "પાણીનો અવાજ સાંભળો"
+      },
+      {
+       "icon": "🐦",
+       "label_gu": "પક્ષી",
+       "do_gu": "શાંત બેસી બહારનો અવાજ",
+       "say_gu": "પક્ષી બોલે છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "વાર્તા + ગોઠવણ",
+     "icon": "📖",
+     "min": 6,
+     "transition_gu": "આજનું કામ પૂરું!",
+     "items": [
+      {
+       "icon": "🧼",
+       "label_gu": "હાથ લૂછો",
+       "do_gu": "પાણી પછી હાથ લૂછો",
+       "say_gu": "હાથ સૂકા કરીએ"
+      },
+      {
+       "icon": "📖",
+       "label_gu": "પુસ્તક ખોલો",
+       "do_gu": "બાળકને પકડવા દો",
+       "say_gu": "વાર્તા શરૂ"
+      },
+      {
+       "icon": "🖼️",
+       "label_gu": "ચિત્ર",
+       "do_gu": "ચિત્ર બતાવો",
+       "say_gu": "આ શું છે?"
+      },
+      {
+       "icon": "👉",
+       "label_gu": "પાનું ફેરવો",
+       "do_gu": "બાળકને ફેરવવા દો",
+       "say_gu": "તું પાનું ફેરવ"
+      },
+      {
+       "icon": "🧺",
+       "label_gu": "ગોઠવો",
+       "do_gu": "વસ્તુઓ ટોપલીમાં",
+       "say_gu": "બધું ગોઠવીએ"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "શાબાશ",
+       "do_gu": "તાળી પાડો",
+       "say_gu": "બહુ સરસ! આજે પૂરું"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "day": 5,
+   "dont_gu": "ચક્કર આવે ત્યાં સુધી ફેરવો નહીં.",
+   "goal": "Roll/spin/bounce movements, position words in/out up/down near/far, sounds t and p.",
+   "icon": "🚗",
+   "materials": [
+    [
+     "⚽",
+     "Ball"
+    ],
+    [
+     "🚗",
+     "Toy car"
+    ],
+    [
+     "📦",
+     "Box"
+    ],
+    [
+     "🧸",
+     "Favourite toy"
+    ],
+    [
+     "📄",
+     "Paper for aeroplane"
+    ]
+   ],
+   "nanny": [
+    {
+     "gu": "દડો ગબડાવો",
+     "icon": "⚽",
+     "min": 5,
+     "say": "દડો જાય છે!"
+    },
+    {
+     "gu": "ગાડી આગળ-પાછળ",
+     "icon": "🚗",
+     "min": 5,
+     "say": "ઝડપી કે ધીમી?"
+    },
+    {
+     "gu": "રમકડું અંદર, બહાર",
+     "icon": "📦",
+     "min": 5,
+     "say": "અંદર મૂકો, બહાર કાઢો"
+    },
+    {
+     "gu": "ઉપર, નીચે, પાસે, દૂર",
+     "icon": "⬆️",
+     "min": 5,
+     "say": "ઉપર! નીચે!"
+    },
+    {
+     "gu": "વાર્તા + ગોઠવણ",
+     "icon": "📖",
+     "min": 5,
+     "say": "બહુ સરસ!"
+    }
+   ],
+   "parent": [
+    {
+     "do": "Weather check with fast/slow arm movements.",
+     "min": 3,
+     "say": "Sunny or cloudy? Fast wind or slow?",
+     "t": "Hello + weather"
+    },
+    {
+     "do": "Copy movements safely in clear space.",
+     "min": 6,
+     "say": "Roll… spin round and round… bounce up and down!",
+     "t": "Move like things"
+    },
+    {
+     "do": "Roll ball, push car, spin toy, bounce ball. Paper aeroplane with adult help.",
+     "min": 8,
+     "say": "Ball rolls straight. Car goes back and forth. Is it fast or slow?",
+     "t": "How things move"
+    },
+    {
+     "do": "Move favourite toy as you say each word; child copies or directs you.",
+     "min": 7,
+     "say": "Toy IN the box, OUT of the box. UP, DOWN, NEAR, FAR.",
+     "t": "Position game"
+    },
+    {
+     "do": "Sound hunt with objects/pictures, revise s/a briefly.",
+     "min": 5,
+     "say": "t-t-top. p-p-pot. Jump when you hear t!",
+     "t": "Sounds t and p"
+    },
+    {
+     "do": "Story/rhyme, tidy, reflection.",
+     "min": 6,
+     "say": "Slow and calm now.",
+     "t": "Story + tidy"
+    }
+   ],
+   "safety": "Clear floor, no spinning till dizzy, soft ball only.",
+   "safety_gu": "જગ્યા ખાલી રાખો.",
+   "success": "Uses one position word; shows fast/slow; hears t or p in a word.",
+   "title": "How Things Move",
+   "title_gu": "વસ્તુઓ કેવી રીતે ખસે છે",
+   "nanny_blocks": [
+    {
+     "title_gu": "નમસ્તે + હવામાન",
+     "icon": "🌤️",
+     "min": 3,
+     "transition_gu": "હવે વસ્તુઓ જેમ હલીએ",
+     "items": [
+      {
+       "icon": "☀️",
+       "label_gu": "સૂરજ",
+       "do_gu": "બારી બહાર બતાવો",
+       "say_gu": "સૂરજ દેખાય છે?"
+      },
+      {
+       "icon": "🌬️",
+       "label_gu": "પવન",
+       "do_gu": "પાંદડાં હલતા બતાવો",
+       "say_gu": "પવન આવે છે"
+      },
+      {
+       "icon": "😊",
+       "label_gu": "લાગણી",
+       "do_gu": "ચહેરો બતાવો",
+       "say_gu": "આજે કેવું લાગે છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "વસ્તુ જેમ હલો",
+     "icon": "🤸",
+     "min": 6,
+     "transition_gu": "હવે વસ્તુઓ કેવી રીતે ખસે છે",
+     "items": [
+      {
+       "icon": "⚽",
+       "label_gu": "ગબડો",
+       "do_gu": "હાથ ગોળ ગોળ ફેરવો",
+       "say_gu": "દડો ગબડે છે"
+      },
+      {
+       "icon": "🌀",
+       "label_gu": "ગોળ ફરો",
+       "do_gu": "ધીમે ગોળ ફરો",
+       "say_gu": "ગોળ, ગોળ!"
+      },
+      {
+       "icon": "⬆️",
+       "label_gu": "ઉછળો",
+       "do_gu": "નાના કૂદકા",
+       "say_gu": "ઉપર, નીચે, ઉછળો!"
+      },
+      {
+       "icon": "✈️",
+       "label_gu": "ઊડો",
+       "do_gu": "હાથ ફેલાવી વિમાન જેમ",
+       "say_gu": "વિમાન ઊડે છે"
+      },
+      {
+       "icon": "🚗",
+       "label_gu": "ગાડી",
+       "do_gu": "ગાડી ચલાવવાનો અભિનય",
+       "say_gu": "ગાડી જાય છે, પોં પોં!"
+      },
+      {
+       "icon": "🪑",
+       "label_gu": "બેસો",
+       "do_gu": "શાંત બેસો",
+       "say_gu": "હવે બેસી જાઓ"
+      }
+     ]
+    },
+    {
+     "title_gu": "કેવી રીતે ખસે છે",
+     "icon": "🚗",
+     "min": 8,
+     "transition_gu": "હવે જગ્યાની રમત",
+     "items": [
+      {
+       "icon": "⚽",
+       "label_gu": "દડો ગબડે",
+       "do_gu": "દડો સીધો ગબડાવો",
+       "say_gu": "દડો સીધો ગબડે છે"
+      },
+      {
+       "icon": "🌀",
+       "label_gu": "ભમરડો ફરે",
+       "do_gu": "ભમરડો/ઢાંકણું ફેરવો",
+       "say_gu": "ગોળ ગોળ ફરે છે"
+      },
+      {
+       "icon": "🏀",
+       "label_gu": "દડો ઉછળે",
+       "do_gu": "દડો જમીન પર ઉછાળો",
+       "say_gu": "ઉપર નીચે ઉછળે છે"
+      },
+      {
+       "icon": "🚗",
+       "label_gu": "ગાડી આગળ-પાછળ",
+       "do_gu": "રમકડા ગાડી આગળ પાછળ",
+       "say_gu": "ગાડી આગળ, ગાડી પાછળ"
+      },
+      {
+       "icon": "✈️",
+       "label_gu": "કાગળ વિમાન",
+       "do_gu": "કાગળ વિમાન ઉડાડો (મોટા બનાવે)",
+       "say_gu": "વિમાન ઊડ્યું!"
+      },
+      {
+       "icon": "⛵",
+       "label_gu": "હોડી તરે",
+       "do_gu": "કાગળ હોડી પાણીમાં/હવામાં બતાવો",
+       "say_gu": "હોડી પાણીમાં તરે છે"
+      },
+      {
+       "icon": "🎠",
+       "label_gu": "ઝૂલો",
+       "do_gu": "ઝૂલાનો અભિનય આગળ પાછળ",
+       "say_gu": "ઝૂલો આગળ, ઝૂલો પાછળ"
+      },
+      {
+       "icon": "🐌",
+       "label_gu": "ધીમું-ઝડપી",
+       "do_gu": "પહેલા ધીમે, પછી ઝડપી ગબડાવો",
+       "say_gu": "ધીમું... હવે ઝડપી!"
+      }
+     ]
+    },
+    {
+     "title_gu": "અંદર-બહાર, ઉપર-નીચે",
+     "icon": "🧸",
+     "min": 7,
+     "transition_gu": "હવે અવાજ t અને p",
+     "items": [
+      {
+       "icon": "📦",
+       "label_gu": "અંદર",
+       "do_gu": "રમકડું ડબ્બામાં મૂકો",
+       "say_gu": "રમકડું અંદર છે"
+      },
+      {
+       "icon": "🧸",
+       "label_gu": "બહાર",
+       "do_gu": "રમકડું બહાર કાઢો",
+       "say_gu": "હવે બહાર છે"
+      },
+      {
+       "icon": "⬆️",
+       "label_gu": "ઉપર",
+       "do_gu": "રમકડું ઊંચું પકડો",
+       "say_gu": "ઉપર!"
+      },
+      {
+       "icon": "⬇️",
+       "label_gu": "નીચે",
+       "do_gu": "રમકડું નીચે મૂકો",
+       "say_gu": "નીચે!"
+      },
+      {
+       "icon": "🤲",
+       "label_gu": "નજીક",
+       "do_gu": "રમકડું નજીક લાવો",
+       "say_gu": "નજીક આવ્યું"
+      },
+      {
+       "icon": "👉",
+       "label_gu": "દૂર",
+       "do_gu": "રમકડું દૂર મૂકો",
+       "say_gu": "હવે દૂર છે"
+      },
+      {
+       "icon": "📖",
+       "label_gu": "ખોલો-બંધ",
+       "do_gu": "પુસ્તક ખોલો, બંધ કરો",
+       "say_gu": "ખોલો... બંધ!"
+      }
+     ]
+    },
+    {
+     "title_gu": "અવાજ: t અને p",
+     "icon": "🔤",
+     "min": 5,
+     "transition_gu": "હવે વાર્તા અને ગોઠવણ",
+     "items": [
+      {
+       "icon": "🐯",
+       "label_gu": "t-t-tiger",
+       "do_gu": "વાઘનું ચિત્ર બતાવો",
+       "say_gu": "t-t-tiger"
+      },
+      {
+       "icon": "🚰",
+       "label_gu": "t-t-tap",
+       "do_gu": "નળ બતાવો",
+       "say_gu": "t-t-tap"
+      },
+      {
+       "icon": "🔝",
+       "label_gu": "t-t-top",
+       "do_gu": "ભમરડો બતાવો",
+       "say_gu": "t-t-top, ગોળ ફરે"
+      },
+      {
+       "icon": "🐷",
+       "label_gu": "p-p-pig",
+       "do_gu": "ડુક્કરનું ચિત્ર બતાવો",
+       "say_gu": "p-p-pig"
+      },
+      {
+       "icon": "🖊️",
+       "label_gu": "p-p-pen",
+       "do_gu": "પેન બતાવો (મોટા પકડે)",
+       "say_gu": "p-p-pen"
+      }
+     ]
+    },
+    {
+     "title_gu": "વાર્તા + ગોઠવણ",
+     "icon": "📖",
+     "min": 6,
+     "transition_gu": "આજનું કામ પૂરું!",
+     "items": [
+      {
+       "icon": "📖",
+       "label_gu": "પુસ્તક ખોલો",
+       "do_gu": "બાળકને પકડવા દો",
+       "say_gu": "વાર્તા શરૂ"
+      },
+      {
+       "icon": "🚗",
+       "label_gu": "ચિત્ર",
+       "do_gu": "ગાડી/પ્રાણીનું ચિત્ર",
+       "say_gu": "આ શું છે?"
+      },
+      {
+       "icon": "👉",
+       "label_gu": "પાનું ફેરવો",
+       "do_gu": "બાળકને ફેરવવા દો",
+       "say_gu": "તું ફેરવ"
+      },
+      {
+       "icon": "❓",
+       "label_gu": "પ્રશ્ન",
+       "do_gu": "એક પ્રશ્ન પૂછો",
+       "say_gu": "તને શું ગમ્યું?"
+      },
+      {
+       "icon": "🧺",
+       "label_gu": "ગોઠવો",
+       "do_gu": "રમકડાં ટોપલીમાં",
+       "say_gu": "બધું ગોઠવીએ"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "શાબાશ",
+       "do_gu": "તાળી પાડો",
+       "say_gu": "બહુ સરસ! આજે પૂરું"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "day": 6,
+   "dont_gu": "સાચા પ્રાણી પાછળ દોડો નહીં.",
+   "goal": "Pet vs wild animals, where animals live, count 1–5 with one-to-one touch.",
+   "icon": "🐶",
+   "materials": [
+    [
+     "🐶",
+     "Toy animals / pictures"
+    ],
+    [
+     "🧺",
+     "Two baskets"
+    ],
+    [
+     "🧱",
+     "Blocks or bottle caps"
+    ],
+    [
+     "📖",
+     "Animal picture book"
+    ],
+    [
+     "🛋️",
+     "Cushion"
+    ]
+   ],
+   "nanny": [
+    {
+     "gu": "પ્રાણીઓ બતાવો, અવાજ કરો",
+     "icon": "🐶",
+     "min": 5,
+     "say": "કૂતરો કેવો અવાજ કરે?"
+    },
+    {
+     "gu": "કૂતરો ઘરમાં, સિંહ જંગલમાં",
+     "icon": "🏠",
+     "min": 6,
+     "say": "કૂતરો ક્યાં રહે છે?"
+    },
+    {
+     "gu": "માછલી પાણીમાં, પક્ષી ઝાડ પર",
+     "icon": "🐟",
+     "min": 5,
+     "say": "માછલી ક્યાં રહે છે?"
+    },
+    {
+     "gu": "અડીને ગણો: ૧ ૨ ૩ ૪ ૫",
+     "icon": "🔢",
+     "min": 6,
+     "say": "એક, બે, ત્રણ, ચાર, પાંચ!"
+    },
+    {
+     "gu": "વાર્તા, પ્રાણીઓ ગોઠવો",
+     "icon": "📖",
+     "min": 5,
+     "say": "બહુ સરસ!"
+    }
+   ],
+   "parent": [
+    {
+     "do": "Weather/feelings, one animal sound together.",
+     "min": 3,
+     "say": "How do you feel? Which animal sound shall we make?",
+     "t": "Hello + feelings"
+    },
+    {
+     "do": "Copy animal movements, stop/go game.",
+     "min": 5,
+     "say": "Hop like rabbit, stomp like elephant, swim like fish!",
+     "t": "Animal movements"
+    },
+    {
+     "do": "Sort toy animals pet/wild into baskets, match each to home picture.",
+     "min": 8,
+     "say": "Dog lives at home. Lion lives in jungle. Fish lives in water. Bird lives on tree.",
+     "t": "Animals and homes"
+    },
+    {
+     "do": "Count animals/blocks touching each once. Empty basket = zero, none.",
+     "min": 7,
+     "say": "Touch and count: one, two, three, four, five!",
+     "t": "Counting 1–5"
+    },
+    {
+     "do": "Happy/sad faces, comfort toy, kind words, sharing practice.",
+     "min": 5,
+     "say": "How does she feel? What can we do to help?",
+     "t": "Kindness talk"
+    },
+    {
+     "do": "Animal story, put animals to bed in basket.",
+     "min": 6,
+     "say": "Animals sleep now, tidy time.",
+     "t": "Story + tidy"
+    }
+   ],
+   "safety": "Observe real animals from distance; never chase or handle unknown animals.",
+   "safety_gu": "અજાણ્યા પ્રાણીને અડો નહીં.",
+   "success": "Matches 2 animals to homes; counts touching each object; imitates animal sound/movement.",
+   "title": "Animals, Homes & Counting",
+   "title_gu": "પ્રાણીઓ, ઘર અને ગણતરી",
+   "nanny_blocks": [
+    {
+     "title_gu": "નમસ્તે + લાગણી",
+     "icon": "😊",
+     "min": 3,
+     "transition_gu": "હવે પ્રાણીઓ જેમ હલીએ",
+     "items": [
+      {
+       "icon": "🌤️",
+       "label_gu": "હવામાન",
+       "do_gu": "બારી બહાર જુઓ",
+       "say_gu": "આજે તડકો છે?"
+      },
+      {
+       "icon": "😊",
+       "label_gu": "ખુશ ચહેરો",
+       "do_gu": "હસો, બાળકને હસવા દો",
+       "say_gu": "હું ખુશ છું. તું?"
+      },
+      {
+       "icon": "🐶",
+       "label_gu": "પ્રાણી યાદ કરો",
+       "do_gu": "કૂતરાનો અવાજ કરી બતાવો",
+       "say_gu": "આજે પ્રાણીઓ મળશે!"
+      }
+     ]
+    },
+    {
+     "title_gu": "પ્રાણી જેમ હલો",
+     "icon": "🐘",
+     "min": 5,
+     "transition_gu": "હવે પ્રાણીઓ અને તેમના ઘર",
+     "items": [
+      {
+       "icon": "🐘",
+       "label_gu": "હાથી ચાલ",
+       "do_gu": "ભારે પગલાં, હાથ સૂંઢ જેમ હલાવો",
+       "say_gu": "હાથી ધીમે ચાલે છે"
+      },
+      {
+       "icon": "🦁",
+       "label_gu": "સિંહ ગર્જના",
+       "do_gu": "હાથ પંજા જેમ, ધીમી ગર્જના",
+       "say_gu": "સિંહ બોલે છે: રોર!"
+      },
+      {
+       "icon": "🐒",
+       "label_gu": "વાંદરો કૂદે",
+       "do_gu": "નાના કૂદકા, હાથ હલાવો",
+       "say_gu": "વાંદરો કૂદે છે"
+      },
+      {
+       "icon": "🐸",
+       "label_gu": "દેડકો કૂદે",
+       "do_gu": "બેસીને નાનો કૂદકો",
+       "say_gu": "દેડકો: ટર્ર ટર્ર!"
+      },
+      {
+       "icon": "🐦",
+       "label_gu": "પક્ષી ઊડે",
+       "do_gu": "હાથ પાંખ જેમ ફેલાવો",
+       "say_gu": "પક્ષી ઊડે છે"
+      }
+     ]
+    },
+    {
+     "title_gu": "પ્રાણીઓ અને ઘર",
+     "icon": "🏠",
+     "min": 8,
+     "transition_gu": "હવે ગણતરી કરીએ",
+     "items": [
+      {
+       "icon": "🐶",
+       "label_gu": "કૂતરો — ઘર",
+       "do_gu": "કૂતરાનું રમકડું/ચિત્ર બતાવો, અવાજ કરો",
+       "say_gu": "કૂતરો કેવો અવાજ કરે? ભૌ ભૌ! કૂતરો ઘરમાં રહે છે"
+      },
+      {
+       "icon": "🐱",
+       "label_gu": "બિલાડી — ઘર",
+       "do_gu": "બિલાડી બતાવો, મૂછનો અભિનય",
+       "say_gu": "બિલાડી: મ્યાઉં મ્યાઉં! બિલાડી ઘરમાં રહે છે"
+      },
+      {
+       "icon": "🐄",
+       "label_gu": "ગાય — તબેલો",
+       "do_gu": "ગાય બતાવો, શિંગડાંનો અભિનય",
+       "say_gu": "ગાય: અંબા અંબા! ગાય તબેલામાં રહે છે"
+      },
+      {
+       "icon": "🦁",
+       "label_gu": "સિંહ — જંગલ",
+       "do_gu": "સિંહ બતાવો, કેશવાળી બતાવો",
+       "say_gu": "સિંહ: રોર! સિંહ જંગલમાં રહે છે"
+      },
+      {
+       "icon": "🐘",
+       "label_gu": "હાથી — જંગલ",
+       "do_gu": "સૂંઢ હલાવો, મોટા કાન બતાવો",
+       "say_gu": "હાથી: પોંઓ! હાથી જંગલમાં રહે છે"
+      },
+      {
+       "icon": "🐦",
+       "label_gu": "પક્ષી — ઝાડ",
+       "do_gu": "પાંખ ફેલાવો, માળો બતાવો",
+       "say_gu": "પક્ષી: ચીં ચીં! પક્ષી ઝાડ પર માળામાં રહે છે"
+      },
+      {
+       "icon": "🐟",
+       "label_gu": "માછલી — પાણી",
+       "do_gu": "હાથ માછલી જેમ તરાવો",
+       "say_gu": "માછલી પાણીમાં તરે છે. બોલતી નથી!"
+      },
+      {
+       "icon": "🐒",
+       "label_gu": "વાંદરો — ઝાડ",
+       "do_gu": "કૂદકા મારો, પૂંછડી બતાવો",
+       "say_gu": "વાંદરો: હૂપ હૂપ! વાંદરો ઝાડ પર રહે છે"
+      }
+     ]
+    },
+    {
+     "title_gu": "ગણતરી ૧-૫",
+     "icon": "🔢",
+     "min": 7,
+     "transition_gu": "હવે દયા અને પ્રેમ",
+     "items": [
+      {
+       "icon": "🐶",
+       "label_gu": "એક કૂતરો",
+       "do_gu": "એક રમકડું મૂકો, અડીને ગણો",
+       "say_gu": "એક કૂતરો"
+      },
+      {
+       "icon": "🐱",
+       "label_gu": "બે બિલાડી",
+       "do_gu": "બે રમકડાં ગણો",
+       "say_gu": "એક, બે બિલાડી"
+      },
+      {
+       "icon": "🧱",
+       "label_gu": "ત્રણ બ્લોક",
+       "do_gu": "ત્રણ બ્લોક ગણો",
+       "say_gu": "એક, બે, ત્રણ"
+      },
+      {
+       "icon": "🖐️",
+       "label_gu": "ચાર આંગળી",
+       "do_gu": "ચાર આંગળી બતાવો",
+       "say_gu": "એક, બે, ત્રણ, ચાર"
+      },
+      {
+       "icon": "🥄",
+       "label_gu": "પાંચ ચમચી",
+       "do_gu": "પાંચ ચમચી ગણો",
+       "say_gu": "એક, બે, ત્રણ, ચાર, પાંચ!"
+      },
+      {
+       "icon": "🍎",
+       "label_gu": "વધારે કયું",
+       "do_gu": "બે થાળી: એકમાં ૨, એકમાં ૪ વસ્તુ",
+       "say_gu": "કઈ થાળીમાં વધારે છે?"
+      },
+      {
+       "icon": "🍎",
+       "label_gu": "ઓછું કયું",
+       "do_gu": "ઓછી વાળી થાળી બતાવો",
+       "say_gu": "આમાં ઓછું છે"
+      }
+     ]
+    },
+    {
+     "title_gu": "દયા રાખો",
+     "icon": "💛",
+     "min": 5,
+     "transition_gu": "હવે વાર્તા અને ગોઠવણ",
+     "items": [
+      {
+       "icon": "🐦",
+       "label_gu": "પક્ષીને પાણી",
+       "do_gu": "પક્ષી માટે પાણીનું વાસણ બતાવો",
+       "say_gu": "પક્ષીને પાણી આપીએ"
+      },
+      {
+       "icon": "🤲",
+       "label_gu": "હળવેથી અડો",
+       "do_gu": "રમકડા પ્રાણીને હળવેથી પંપાળો",
+       "say_gu": "હળવેથી, પ્રેમથી"
+      },
+      {
+       "icon": "🧸",
+       "label_gu": "વહેંચો",
+       "do_gu": "રમકડું વારાફરતી આપો",
+       "say_gu": "તારો વારો, મારો વારો"
+      },
+      {
+       "icon": "✋",
+       "label_gu": "રાહ જુઓ",
+       "do_gu": "હાથ બતાવી રાહ જોવાનું શીખવો",
+       "say_gu": "થોડી રાહ જુઓ"
+      },
+      {
+       "icon": "🙏",
+       "label_gu": "આભાર",
+       "do_gu": "આભાર કહી હાથ જોડો",
+       "say_gu": "આભાર!"
+      }
+     ]
+    },
+    {
+     "title_gu": "વાર્તા + ગોઠવણ",
+     "icon": "📖",
+     "min": 6,
+     "transition_gu": "આજનું કામ પૂરું!",
+     "items": [
+      {
+       "icon": "📖",
+       "label_gu": "પુસ્તક ખોલો",
+       "do_gu": "પ્રાણીઓનું પુસ્તક ખોલો",
+       "say_gu": "વાર્તા શરૂ"
+      },
+      {
+       "icon": "🦁",
+       "label_gu": "ચિત્ર",
+       "do_gu": "સિંહનું ચિત્ર બતાવો",
+       "say_gu": "આ કયું પ્રાણી છે?"
+      },
+      {
+       "icon": "🐶",
+       "label_gu": "અવાજ યાદ",
+       "do_gu": "કૂતરાનો અવાજ ફરી કરો",
+       "say_gu": "કૂતરો કેવો બોલે? ભૌ ભૌ!"
+      },
+      {
+       "icon": "👉",
+       "label_gu": "પાનું ફેરવો",
+       "do_gu": "બાળકને ફેરવવા દો",
+       "say_gu": "તું પાનું ફેરવ"
+      },
+      {
+       "icon": "🧺",
+       "label_gu": "ગોઠવો",
+       "do_gu": "રમકડાં ટોપલીમાં મૂકો",
+       "say_gu": "બધા પ્રાણીઓ ઘરે જાય"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "શાબાશ",
+       "do_gu": "તાળી પાડો",
+       "say_gu": "બહુ સરસ! આજે પૂરું"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "Activities mapped to topics in the supplied Cambridge EY-1 curriculum PDF. Not Cambridge-accredited or Cambridge-recommended."
+}
