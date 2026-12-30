@@ -2553,6 +2553,392 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-31",
+   "day": 8,
+   "title": "Tall Tree, Listening Ears & a Sleepy Body",
+   "title_gu": "ઊંચું ઝાડ, સાંભળતા કાન, ઊંઘતું શરીર",
+   "icon": "🌳",
+   "goal": "Week 2, Day 8 (myself theme again, with variations): move and freeze, touch named body parts, show tall/short and big/small with the whole body, explore the five senses with household things, play with just two sounds — t (tap) and p (pat) — then slow down with a goodnight-body game. No worksheets, nothing to memorise; watching, pointing or copying once all count.",
+   "materials": [
+    [
+     "🛋️",
+     "Big + small cushion"
+    ],
+    [
+     "🧺",
+     "Basket, dabba, spoon"
+    ],
+    [
+     "🍋",
+     "Lemon peel + banana"
+    ],
+    [
+     "🧸",
+     "Soft toy + blanket"
+    ]
+   ],
+   "parent": [
+    {
+     "t": "Dance & Freeze: body parts (movement first)",
+     "min": 6,
+     "do": "Setup: clear the floor; big cushion flat on one side, small cushion flat 2–3 metres away (folded razai/towel piles work). Phone in your hand unplugged, or just hum/clap; hold a dupatta as the freeze signal. 0–2 min: wiggle shoulders/arms/hips to music, stop and freeze like a statue, repeat. 2–6 min: freeze four times, touching your own nose, knee, elbow, tummy first and waiting — never move the child's hand for them. If refuses: do one silly freeze yourself and offer the music-boss job (clapping to stop you); watching counts. Safety: cushions flat, no running/jumping off them, dupatta never tied on the child, stop if dizzy.",
+     "say": "Aao, hum dance karte hain! Wiggle, wiggle… freeze! Ruko, statue bano! Freeze — touch your nose! Freeze — touch your knee!"
+    },
+    {
+     "t": "Tall Tree, Small Seed + big/small steps",
+     "min": 4,
+     "do": "No music now. Stretch arms high and stand tall like a tree for a slow count of 3, then bend knees and hug them to crouch small like a seed; repeat 3 times, a little faster only if enjoyed. Tiptoes optional — offer a hand for balance. Then walk beside the child: three slow big steps to the big cushion and sit; small tiptoe steps together to the small cushion; finish sitting with a hug or high-five. If bored: child becomes the leader who calls freeze or chooses the body part. Keep it walking/wiggling, not running.",
+     "say": "Ab tall tree bano, lamba tree — up, up, up! Ab chhota seed bano — down, down, down! Bade kadam to the big cushion… chhote kadam to the small cushion. Baith jao — well done!"
+    },
+    {
+     "t": "Senses Basket: listen + t/p sounds",
+     "min": 6,
+     "do": "Prepare before calling the child: small plastic dabba with dry dal/rice, lid taped shut by you (check it stays sealed); wooden spoon; basket/box. No letter cards — only hearing sounds. 0–2 min: point to your own eyes, ears, nose, hands, tongue one at a time, pausing for copying; playful, not a quiz. 2–5 min: shake the sealed dabba by your ear, then let the child shake; tap the spoon slowly 3 times on the basket/floor for t-t-t, pat your knees 3 times for p-p-p, repeat and invite copying either. Do not correct sounds. If bored: hide the dabba behind your back, shake quiet then loud. If refuses: offer holding the spoon or choosing what comes next. Safety: dabba stays sealed — take it away if the lid loosens; spoon taps basket/floor only, never near faces.",
+     "say": "Ye meri aankhein, I see. Ye mere kaan, I hear. Ye meri naak, I smell. Ye mere haath, I touch. Ye meri jeebh, I taste. Suno… t-t-t, tap tap tap. Ab p-p-p, pat pat pat. Tum bhi karo — tap ya pat?"
+    },
+    {
+     "t": "Senses Basket: smell, touch, look, taste",
+     "min": 5,
+     "do": "You hold both bowls; keep them out of reach until needed. Smell (2 min): sniff the lemon peel bowl yourself with a happy face, hold it a little way from the child's nose so they lean in only if they want; turning away is a fine answer. Touch/look (2 min): child strokes the smooth wooden spoon and feels the basket; point to the yellow peel without handing it over. Taste (1 min): wash/wipe hands, child seated, hold the banana bowl while they take one small piece of a fruit they already eat safely; let them chew and swallow fully before talking. Skip tasting if unsure, coughing, sleepy or not hungry — never push smell or food to the face. Safety: peel is smell-only, not rubbed on skin/eyes; supervise eating seated.",
+     "say": "Soongho… khatta lemon! Mmm, smell aayi? Pasand hai ya nahi? Chhoo kar dekho — smooth spoon. Aankhon se dekho — peela, yellow lemon! Ab jeebh ki baari — chhota sa banana. Meetha hai?"
+    },
+    {
+     "t": "Goodnight, My Body: toes to tummy (calm)",
+     "min": 5,
+     "do": "Dim lights a little, keeping enough light to see. Big pillow behind the child to lean on, small cushion beside you as the toy's bed, blanket across legs only — never over face/head, never wrapped or tied. 0–2 min: pat the big pillow, child places soft toy on the small cushion, settle blanket over legs. 2–5 min: wiggle toes then still them, gently pat legs, rest a hand on tummy and breathe slowly; invite copying each part, do not tickle. If refuses: no forced blanket/touch — holding the toy nearby counts.",
+     "say": "Bada takiya tumhare liye, chhota takiya dost ke liye. Big pillow, small pillow — ab aaram karo. Shubh raatri, pairon. Goodnight toes — wiggle, wiggle… ab rest. Shubh raatri, pet."
+    },
+    {
+     "t": "Goodnight, My Body: hands & quiet listening",
+     "min": 4,
+     "do": "Shake hands very gently, then lay them quiet in the lap. Shrug shoulders up once and let them drop. Offer a small hug to self or toy only if wanted. Cup ears and listen to the quiet room for a few seconds; pretend to smell a flower — slow breath in through nose, slow blow out, twice. Whisper goodnight to the toy and to the child. No need for closed eyes or lying perfectly still; one quiet minute is a good ending.",
+     "say": "Shubh raatri, haathon. Goodnight hands — shake, shake… ab shaant. Ek chhoti si jhappi. Suno… kitna shaant hai. Phool soongho, hawa bahar. Shubh raatri, dost."
+    },
+    {
+     "t": "Moonlight cuddle + tidy (calm close)",
+     "min": 5,
+     "do": "Cuddle in whatever position the child chooses, blanket across legs. Look for the moon/stars if visible, else imagine the moon behind clouds. Ask one favourite moment; accept a word, gesture or silence, then share yours in one short sentence. Hum a slow familiar lullaby or repeat 'shubh raatri' twice; pat the back only if liked. Tidy together: spoon and sealed dabba back in basket, small cushion beside big pillow, toy settled in its sleeping place; you take food bowls to kitchen, peel in bin, wash hands. Then usual bedtime routine. Praise company, not performance.",
+     "say": "Aaj mujhe tumhare saath khelne mein bahut mazaa aaya. Tumne suna, soongha, chhua aur apne shareer ko aaram diya. Shubh raatri, meri jaan — kal phir khelenge."
+    }
+   ],
+   "nanny": [
+    {
+     "gu": "નાચો અને થીજી જાઓ",
+     "icon": "🎵",
+     "min": 6,
+     "say": "હલો, હલો… થીજી જાઓ!"
+    },
+    {
+     "gu": "ઊંચું ઝાડ, નાનું બીજ",
+     "icon": "🌳",
+     "min": 4,
+     "say": "ઊંચું ઝાડ, નાનું બીજ"
+    },
+    {
+     "gu": "ઇન્દ્રિયો + ઠપ, થપ અવાજ",
+     "icon": "👂",
+     "min": 6,
+     "say": "ટ-ટ-ટ ઠપ, પ-પ-પ થપ"
+    },
+    {
+     "gu": "સૂંઘો, અડો, જુઓ, ચાખો",
+     "icon": "🍋",
+     "min": 5,
+     "say": "લીંબુ સૂંઘો, કેળું ચાખો"
+    },
+    {
+     "gu": "શુભ રાત્રિ, મારું શરીર",
+     "icon": "🌙",
+     "min": 5,
+     "say": "શુભ રાત્રિ, પગ"
+    },
+    {
+     "gu": "શુભ રાત્રિ, હાથો",
+     "icon": "✋",
+     "min": 4,
+     "say": "શુભ રાત્રિ, હાથો"
+    },
+    {
+     "gu": "ચંદ્ર, ગીત અને ગોઠવણ",
+     "icon": "📖",
+     "min": 5,
+     "say": "બહુ સરસ! શુભ રાત્રિ"
+    }
+   ],
+   "safety": "Clear floor, cushions flat, no running/jumping off cushions. Dabba lid taped shut — remove if it loosens; dry dal/rice never loose or eaten. Lemon peel smell-only, held by adult. Banana only if already eaten safely, small pieces, seated and supervised. Blanket across legs only, never over face or tied. Supervise throughout.",
+   "safety_gu": "ડબ્બો બંધ જ રાખો. ધાબળો મોં પર નહીં.",
+   "dont_gu": "બાળકને દબાણ ન કરો. ના કહે તો બીજું કામ આપો.",
+   "success": "Any one sign counts: froze once, touched one named body part, stretched tall/crouched small, big then small steps, pointed to a sense organ, shook dabba, copied tap/pat or a t/p sound, sniffed/touched/looked/tasted or clearly said no, or settled for a quiet goodnight moment.",
+   "nanny_blocks": [
+    {
+     "title_gu": "નાચો અને થીજી જાઓ",
+     "icon": "🎵",
+     "min": 6,
+     "transition_gu": "હવે ઊંચું ઝાડ, નાનું બીજ",
+     "items": [
+      {
+       "icon": "🎵",
+       "label_gu": "ગીત ચાલુ",
+       "do_gu": "ગીત વગાડો, ખભા-હાથ હલાવો",
+       "say_gu": "હલો, હલો, નાચીએ!"
+      },
+      {
+       "icon": "🧊",
+       "label_gu": "થીજી જાઓ",
+       "do_gu": "ગીત બંધ કરો, દુપટ્ટો ઊંચો કરો, મૂર્તિ બનો",
+       "say_gu": "થીજી જાઓ! મૂર્તિ બનો"
+      },
+      {
+       "icon": "👃",
+       "label_gu": "નાક અડો",
+       "do_gu": "ગીત બંધ, પોતાનું નાક અડો, રાહ જુઓ",
+       "say_gu": "થીજી જાઓ! નાક અડો"
+      },
+      {
+       "icon": "🦵",
+       "label_gu": "ઘૂંટણ અડો",
+       "do_gu": "ગીત બંધ, ઘૂંટણ અડો",
+       "say_gu": "ઘૂંટણ અડો!"
+      },
+      {
+       "icon": "💪",
+       "label_gu": "કોણી અડો",
+       "do_gu": "ગીત બંધ, કોણી અડો",
+       "say_gu": "કોણી અડો!"
+      },
+      {
+       "icon": "🫃",
+       "label_gu": "પેટ અડો",
+       "do_gu": "ગીત બંધ, પેટ પર હાથ મૂકો",
+       "say_gu": "પેટ અડો!"
+      }
+     ]
+    },
+    {
+     "title_gu": "ઊંચું ઝાડ, નાનું બીજ",
+     "icon": "🌳",
+     "min": 4,
+     "transition_gu": "હવે ઇન્દ્રિયોની ટોપલી",
+     "items": [
+      {
+       "icon": "🌳",
+       "label_gu": "ઊંચું ઝાડ",
+       "do_gu": "હાથ ઊંચા ખેંચો, ત્રણ સુધી ગણો",
+       "say_gu": "ઊંચું ઝાડ! ઉપર, ઉપર, ઉપર"
+      },
+      {
+       "icon": "🌱",
+       "label_gu": "નાનું બીજ",
+       "do_gu": "ઘૂંટણ પકડી નાના થઈ બેસો",
+       "say_gu": "નાનું બીજ! નીચે, નીચે, નીચે"
+      },
+      {
+       "icon": "👣",
+       "label_gu": "મોટાં પગલાં",
+       "do_gu": "ત્રણ મોટાં પગલાં મોટા ગાદલા સુધી, બેસો",
+       "say_gu": "મોટાં પગલાં, મોટું ગાદલું"
+      },
+      {
+       "icon": "🐾",
+       "label_gu": "નાનાં પગલાં",
+       "do_gu": "નાનાં પગલાં નાના ગાદલા સુધી, બેસો, તાળી",
+       "say_gu": "નાનાં પગલાં, નાનું ગાદલું. શાબાશ!"
+      }
+     ]
+    },
+    {
+     "title_gu": "ઇન્દ્રિયો + ઠપ, થપ અવાજ",
+     "icon": "👂",
+     "min": 6,
+     "transition_gu": "હવે સૂંઘો, અડો, ચાખો",
+     "items": [
+      {
+       "icon": "👀",
+       "label_gu": "આંખો-કાન",
+       "do_gu": "પોતાની આંખો, પછી કાન બતાવો",
+       "say_gu": "આંખો જુએ, કાન સાંભળે"
+      },
+      {
+       "icon": "👃",
+       "label_gu": "નાક-હાથ-જીભ",
+       "do_gu": "નાક, હાથ, જીભ બતાવો, ધીમે",
+       "say_gu": "નાક સૂંઘે, હાથ અડે, જીભ ચાખે"
+      },
+      {
+       "icon": "🫙",
+       "label_gu": "ડબ્બો હલાવો",
+       "do_gu": "બંધ ડબ્બો કાન પાસે હલાવો, બાળકને આપો",
+       "say_gu": "સાંભળો, સાંભળો! અવાજ આવે છે?"
+      },
+      {
+       "icon": "🥄",
+       "label_gu": "ટ-ટ-ટ ઠપ",
+       "do_gu": "ચમચી ટોપલી પર ત્રણ વાર ધીમે ઠપકારો",
+       "say_gu": "ટ-ટ-ટ, ઠપ, ઠપ, ઠપ"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "પ-પ-પ થપ",
+       "do_gu": "ઘૂંટણ પર ત્રણ વાર હળવે થપથપાવો",
+       "say_gu": "પ-પ-પ, થપ, થપ, થપ"
+      },
+      {
+       "icon": "🔁",
+       "label_gu": "ફરી કરો",
+       "do_gu": "ઠપ કે થપ ફરી કરો, બાળકને કરવા દો",
+       "say_gu": "તું કર — ઠપ કે થપ?"
+      }
+     ]
+    },
+    {
+     "title_gu": "સૂંઘો, અડો, જુઓ, ચાખો",
+     "icon": "🍋",
+     "min": 5,
+     "transition_gu": "હવે શાંત થઈએ, શુભ રાત્રિ",
+     "items": [
+      {
+       "icon": "🍋",
+       "label_gu": "લીંબુ સૂંઘો",
+       "do_gu": "લીંબુની છાલનો વાટકો તમે પકડો, પહેલાં તમે સૂંઘો",
+       "say_gu": "સૂંઘો… ખાટું લીંબુ!"
+      },
+      {
+       "icon": "😊",
+       "label_gu": "ગમ્યું?",
+       "do_gu": "વાટકો દૂર રાખો, બાળક જાતે નજીક આવે તો જ",
+       "say_gu": "સુગંધ આવી? ગમ્યું કે નહીં?"
+      },
+      {
+       "icon": "🥄",
+       "label_gu": "ચમચી અડો",
+       "do_gu": "લાકડાની ચમચી હાથમાં આપો, લીસી બતાવો",
+       "say_gu": "અડીને જુઓ — લીસી ચમચી"
+      },
+      {
+       "icon": "🧺",
+       "label_gu": "ટોપલી અડો",
+       "do_gu": "ટોપલીને અડવા દો, પીળું લીંબુ બતાવો",
+       "say_gu": "ટોપલી કેવી લાગે છે? પીળું લીંબુ!"
+      },
+      {
+       "icon": "🍌",
+       "label_gu": "કેળું ચાખો",
+       "do_gu": "હાથ ધોવડાવો, બેસાડી નાનો ટુકડો આપો",
+       "say_gu": "નાનું કેળું ચાખો. મીઠું છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "શુભ રાત્રિ, મારું શરીર",
+     "icon": "🌙",
+     "min": 5,
+     "transition_gu": "હવે હાથ અને ખભા શાંત",
+     "items": [
+      {
+       "icon": "🛏️",
+       "label_gu": "મોટું-નાનું ગાદલું",
+       "do_gu": "મોટું ઓશીકું બાળક માટે, નાનું રમકડા માટે",
+       "say_gu": "મોટું ઓશીકું તારું, નાનું દોસ્તનું"
+      },
+      {
+       "icon": "🧸",
+       "label_gu": "રમકડું સુવડાવો",
+       "do_gu": "રમકડું નાના ગાદલા પર મૂકવા દો, ધાબળો પગ પર જ",
+       "say_gu": "દોસ્તને સુવડાવીએ, આરામ કરીએ"
+      },
+      {
+       "icon": "🦶",
+       "label_gu": "પગની આંગળીઓ",
+       "do_gu": "આંગળીઓ હલાવો, પછી શાંત કરો",
+       "say_gu": "શુભ રાત્રિ, પગ. હલો… હવે આરામ"
+      },
+      {
+       "icon": "🦵",
+       "label_gu": "પગ થપથપાવો",
+       "do_gu": "પગ હળવે થપથપાવો",
+       "say_gu": "શુભ રાત્રિ, પગો"
+      },
+      {
+       "icon": "🫃",
+       "label_gu": "પેટ પર હાથ",
+       "do_gu": "પેટ પર હાથ, ધીમે શ્વાસ લો",
+       "say_gu": "શુભ રાત્રિ, પેટ"
+      }
+     ]
+    },
+    {
+     "title_gu": "શુભ રાત્રિ, હાથો",
+     "icon": "✋",
+     "min": 4,
+     "transition_gu": "હવે ચંદ્ર અને ગોઠવણ",
+     "items": [
+      {
+       "icon": "✋",
+       "label_gu": "હાથ હલાવો",
+       "do_gu": "હાથ હળવે હલાવો, પછી ખોળામાં શાંત",
+       "say_gu": "શુભ રાત્રિ, હાથો. હલો… હવે શાંત"
+      },
+      {
+       "icon": "🙆",
+       "label_gu": "ખભા નીચે",
+       "do_gu": "ખભા ઊંચા કરી નીચે મૂકો",
+       "say_gu": "ખભા નીચે, શાંત"
+      },
+      {
+       "icon": "🤗",
+       "label_gu": "નાની ઝપ્પી",
+       "do_gu": "પોતાને કે રમકડાને ઝપ્પી, બાળક ઇચ્છે તો જ",
+       "say_gu": "નાની ઝપ્પી!"
+      },
+      {
+       "icon": "🌸",
+       "label_gu": "ફૂલ સૂંઘો",
+       "do_gu": "કાલ્પનિક ફૂલ સૂંઘો, ધીમે શ્વાસ બહાર, બે વાર",
+       "say_gu": "ફૂલ સૂંઘો, હવા બહાર. શુભ રાત્રિ, દોસ્ત"
+      }
+     ]
+    },
+    {
+     "title_gu": "ચંદ્ર + ગોઠવણ",
+     "icon": "📖",
+     "min": 5,
+     "transition_gu": "આજનું કામ પૂરું!",
+     "items": [
+      {
+       "icon": "🌙",
+       "label_gu": "ચંદ્ર જુઓ",
+       "do_gu": "બારીમાં ચંદ્ર-તારા શોધો, ન દેખાય તો કલ્પના કરો",
+       "say_gu": "જો, ચંદ્ર! શુભ રાત્રિ, ચંદ્ર"
+      },
+      {
+       "icon": "❓",
+       "label_gu": "શું ગમ્યું?",
+       "do_gu": "એક પ્રશ્ન પૂછો, રાહ જુઓ, જવાબ સ્વીકારો",
+       "say_gu": "આજે શું સૌથી ગમ્યું?"
+      },
+      {
+       "icon": "🎵",
+       "label_gu": "ધીમું ગીત",
+       "do_gu": "ધીમું જાણીતું ગીત ગાઓ",
+       "say_gu": "શુભ રાત્રિ, શુભ રાત્રિ"
+      },
+      {
+       "icon": "🧺",
+       "label_gu": "ટોપલીમાં મૂકો",
+       "do_gu": "ચમચી અને બંધ ડબ્બો ટોપલીમાં, સાથે મળીને",
+       "say_gu": "એક, બે, ટોપલીમાં મૂકો"
+      },
+      {
+       "icon": "👏",
+       "label_gu": "શાબાશ",
+       "do_gu": "તાળી પાડો, હસો, હાથ ધોવો",
+       "say_gu": "બહુ સરસ! આજે પૂરું. શુભ રાત્રિ"
+      }
+     ]
+    }
+   ]
   }
  ],
  "note": "Activities mapped to topics in the supplied Cambridge EY-1 curriculum PDF. Not Cambridge-accredited or Cambridge-recommended."

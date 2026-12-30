@@ -75,15 +75,16 @@ def overview_page(day, blocks):
         if x > W-300: x = 50; y += 205
     y += 225
     d.text((50, y), "આજનું કામ (દરેક મિનિટનું પગલું આગળના પાને):", font=font(GUB, 38), fill=GREEN); y += 70
+    rh = 118 if len(blocks) <= 6 else 92  # compact rows so safety boxes stay on page
     for i, b in enumerate(blocks, 1):
-        d.rounded_rectangle([50, y, W-50, y+118], 18, fill="white")
-        d.ellipse([72, y+24, 142, y+94], fill=GREEN)
-        d.text((107, y+36), str(i), font=font(GUB, 42), fill="white", anchor="ma")
-        paste_emoji(img, (160, y+12), b["icon"], 95)
-        d.text((275, y+30), b["title_gu"], font=font(GUB, 40), fill=DARK)
-        d.text((W-300, y+34), f"{b['min']} મિનિટ", font=font(GUB, 36), fill=GREEN)
-        d.rectangle([W-150, y+30, W-95, y+85], outline=GREEN, width=5)
-        y += 136
+        d.rounded_rectangle([50, y, W-50, y+rh], 18, fill="white")
+        d.ellipse([72, y+rh//2-35, 142, y+rh//2+35], fill=GREEN)
+        d.text((107, y+rh//2-23), str(i), font=font(GUB, 42), fill="white", anchor="ma")
+        paste_emoji(img, (160, y+rh//2-47), b["icon"], 95)
+        d.text((275, y+rh//2-29), b["title_gu"], font=font(GUB, 40), fill=DARK)
+        d.text((W-300, y+rh//2-25), f"{b['min']} મિનિટ", font=font(GUB, 36), fill=GREEN)
+        d.rectangle([W-150, y+rh//2-27, W-95, y+rh//2+28], outline=GREEN, width=5)
+        y += rh + 18
     y += 10
     for (x0, title, body, fill, edge, tc) in [
         (50, "X  ન કરો", day["dont_gu"], "#fff3e0", "#ef8f00", "#b25f00"),
