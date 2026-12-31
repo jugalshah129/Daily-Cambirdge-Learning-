@@ -2939,6 +2939,392 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "day": 9,
+   "title": "Ball Postman, Shape Detective & Sleepy Family",
+   "title_gu": "દડાનો ટપાલી, આકાર જાસૂસ, ઊંઘતું કુટુંબ",
+   "icon": "⚽",
+   "goal": "Week 2, Day 9 (family theme again, with variations): burn off evening energy rolling a soft ball and waiting for a turn, notice circle, square, rectangle and triangle in real household objects, then wind down naming family members and tucking soft toys in. No worksheets, nothing to memorise; pointing, touching or copying once all count. Activities mapped to topics in the supplied Cambridge EY-1 curriculum PDF — not Cambridge-accredited or Cambridge-recommended.",
+   "materials": [
+    [
+     "⚽",
+     "Soft ball / rolled socks"
+    ],
+    [
+     "🧺",
+     "Basket + 2 cushions"
+    ],
+    [
+     "⭕",
+     "Lid, napkins, book"
+    ],
+    [
+     "🧸",
+     "Soft toys + blanket"
+    ]
+   ],
+   "parent": [
+    {
+     "t": "Ball Postman: sitting rolls + my turn (movement first)",
+     "min": 5,
+     "do": "Setup: clear the floor, move breakables away. Two cushions (or folded towels/dupattas) facing each other, one big step apart; basket to one side for later. Soft ball only — or two clean socks rolled inside a third. Sit on your cushion first so your child copies you. 0–2 min: roll the ball very slowly along the floor to your child, hands wide to show stopping; they stop it with hands, feet or tummy and push it back any way. 2–5 min: keep rolling back and forth, naming turns — hands on your knees while waiting, modelling the wait. If refuses: sit and roll gently to their feet; let them be post-box keeper handing it back. Two or three rolls counts. Safety: roll along the floor, never throw at faces; bare feet or non-slip footwear.",
+     "say": "Dekho beta, ball dheere se roll hota hai. Tumhari baari — haath se pakdo, phir meri taraf roll karo. Meri baari… ab tumhari baari. Shabaash, you waited!"
+    },
+    {
+     "t": "Ball Postman: basket parcels + roll, stop, hug",
+     "min": 6,
+     "do": "Stand together. Basket (laundry basket, big box or bucket) against a wall/sofa so it cannot tip; one cushion about a metre in front as the standing spot. Child rolls the ball in as a parcel for a family member, walks to fetch it, walks once around the cushion like a postman van, then watches your turn. Repeat with different family names. Then slow down: one instruction at a time — roll, stop, hug the ball — copying the actions yourself. Finish seated with two or three very slow rolls. If bored: move the basket to one side, deliver to different people by name, or let your child choose the instruction and you follow it. Tidy: child puts the ball in the basket and carries one cushion back; thank your postman by name. Success: one roll roughly towards you/basket, waiting a few seconds, fetching, or hugging on stop — accuracy does not matter.",
+     "say": "Ab tum Ball Postman ho! Ye parcel Dadi ke liye hai. Yahan khade ho, basket me roll karo. Phir ball leke aao — ab meri baari. Roll karo… Stop! Ab ball ko hug karo."
+    },
+    {
+     "t": "Shape Detective: circle, square, rectangle",
+     "min": 5,
+     "do": "Wash hands together first (kitchen objects). Sit with a dupatta/mat spread out and only four objects in a basket beside you — four avoids overwhelm. Before starting, fold one napkin into a square and another diagonally into a triangle, different colours if possible. 0–2 min: round plastic dabba lid (smooth edges; or unbreakable plate/coaster) — trace its edge slowly all the way round, hand it over to hold, trace and roll gently. 2–5 min: square napkin and rectangular picture book side by side; trace sides, tap each corner with a fingertip, invite tapping too. This is exploring, not a test — no need to repeat names. If refuses: let them hold/stack/carry while you name shapes quietly. Safety: unbreakable, smooth edges only; no glass, sharp metal or swallowable pieces; supervise throughout.",
+     "say": "Dekho, ye gol hai — circle. Finger ghumao, round and round. Koi corner nahi hai! Ye square hai — chaukor. Aur ye book rectangle hai, iski side lambi hai. Corners ko touch karo, ek, do…"
+    },
+    {
+     "t": "Shape Detective: triangle roof + favourite",
+     "min": 5,
+     "do": "Bring out the triangle napkin, one point at the top. Trace its three sides, then rest it on the book like a roof. Then lay all four objects in a row and ask for one at a time by describing it — pointing, touching or handing over all count. End by letting your child choose a favourite shape to hold. If bored: hide one object under the dupatta for a peekaboo reveal, trace a big shape in the air or on their palm, or point to the same shape in the room (rectangular window, round clock) — pointing only, no touching switches or sockets. Tidy: napkins back in the basket, book carried back, mat folded together holding one corner each. Success: tracing a round edge, tapping a corner, or handing over one object when described. Naming all four is not expected.",
+     "say": "Ye triangle hai — tikona, teen side. Upar wala point dekho, jaise ghar ki chhat, a roof! Detective, mujhe gol wala do… Shabaash! Ab triangle wali chhat kahan hai? Tumhara favourite kaunsa hai?"
+    },
+    {
+     "t": "Sleepy Family: hello + tiny story (calm)",
+     "min": 5,
+     "do": "Dim harsh light if you can. Cushion in front of you as the family bed; three or four clean soft toys (or rolled socks / soft cushions) lined up, blanket folded beside you. Use the names your child actually uses — Mummy, Papa, Dada, Dadi, Bhai, Didi. 0–2 min: touch each toy and introduce it; if you use a family photo, hold it yourself and point as you name each toy. Child points, waves, hugs or names. 2–5 min: tiny story, moving toys gently — family shared a mango, went on a jhula in the park, then felt sleepy. Invite your child to move one toy or pretend to eat. If refuses: let them hold one favourite toy while you tell it, or skip to the blanket cuddle; never force naming. Safety: clean soft toys, no loose buttons/eyes or detachable parts; phone stays in your hands.",
+     "say": "Ye Mummy hai, ye Papa hai, aur ye tum ho. Sab ghar wale yahan hain. Hello bolo! Aaj family ne aam khaya, yummy! Phir park me jhula jhoola. Ab sabko neend aa rahi hai, aaram ka time."
+    },
+    {
+     "t": "Sleepy Family: blanket goodnight + breathing",
+     "min": 4,
+     "do": "Lay the toys side by side on the cushion bed. Together pull the blanket (dupatta, baby blanket, towel or shawl) over them and pat each one gently, saying goodnight to each by name. Then hand on your own tummy: two or three slow breaths, pretending to smell a flower and blow very gently; your child copies or just cuddles in. If bored: one toy peeks out for soft peekaboo, or wakes for a pretend sip of water before being tucked in again — keep voices whispery. Tidy: child carries one toy back while you fold the blanket together; keeping one comfort toy for bed is fine. Safety: blanket over the toys only, never over your child's face. Success: naming/pointing to one family member, patting gently, waving goodnight, or settling against you.",
+     "say": "Aaram se so jao, Mummy. Goodnight, Papa. Dhyaan se blanket odho. Goodnight, sab ko. Phool soongho… dheere se phoonk. Ek aur baar. Ab family so gayi, shhh."
+    },
+    {
+     "t": "Goodnight Ghar: three slow breaths (calm close)",
+     "min": 5,
+     "do": "Sit together in dim light, child on your lap or leaning against you; let the room stay quiet a moment. Remember the evening out loud yourself, without quizzing — one thing from the ball game, one shape, one family member. Long hug, gentle rocking or slow back-pats. Three slow breaths together, smelling an imaginary phool and blowing out very gently each time. Then move calmly into your usual bedtime routine — teeth, pyjamas, story or song — voice soft. Observation to note: waited for a turn; rolled towards you/basket or followed roll/stop/hug; pointed to or handed over one shape object; named/pointed to a family member or tucked a toy in gently.",
+     "say": "Aaj humne ball roll kiya, gol shape dekha, aur family ko goodnight bola. Ab aaram ka time hai. I love you, beta. Goodnight."
+    }
+   ],
+   "nanny": [
+    {
+     "gu": "દડાનો ટપાલી: બેસીને ગબડાવો",
+     "icon": "⚽",
+     "min": 5,
+     "say": "હવે તારો વારો! શાબાશ"
+    },
+    {
+     "gu": "ટોપલીમાં પાર્સલ",
+     "icon": "📮",
+     "min": 6,
+     "say": "ગબડાવો... અટકો! ભેટો!"
+    },
+    {
+     "gu": "આકાર જાસૂસ: ગોળ, ચોરસ",
+     "icon": "🔍",
+     "min": 5,
+     "say": "આ ગોળ છે, સર્કલ!"
+    },
+    {
+     "gu": "ત્રિકોણ છત + મનપસંદ",
+     "icon": "🏠",
+     "min": 5,
+     "say": "જુઓ, ઘરની છત!"
+    },
+    {
+     "gu": "ઊંઘતું કુટુંબ: નમસ્તે + વાર્તા",
+     "icon": "🧸",
+     "min": 5,
+     "say": "આ મમ્મી છે, હેલો!"
+    },
+    {
+     "gu": "ધાબળો + શુભ રાત્રિ",
+     "icon": "🌙",
+     "min": 4,
+     "say": "શુભ રાત્રિ, બધાને!"
+    },
+    {
+     "gu": "શુભ રાત્રિ, ઘર",
+     "icon": "🏡",
+     "min": 5,
+     "say": "એક, બે, ત્રણ... શુભ રાત્રિ"
+    }
+   ],
+   "safety": "Soft ball or rolled socks only, rolled along the floor — never thrown, especially not at faces. Floor clear, basket against a wall, bare feet or non-slip footwear; stop if climbing furniture. Shape objects unbreakable with smooth edges, nothing swallowable; wash hands before/after kitchen items. Clean soft toys with no loose parts; blanket over toys only, never over the child's face. Supervise throughout.",
+   "safety_gu": "નરમ દડો જ. ધાબળો મોં પર નહીં.",
+   "dont_gu": "બાળકને દબાણ ન કરો. ના કહે તો બીજું કામ આપો.",
+   "success": "Any one sign counts: waited a few seconds for a turn, rolled towards you or the basket, followed roll/stop/hug, pointed to or handed over one shape object (gol, square, rectangle or triangle), named or pointed to a family member, or tucked a toy in gently.",
+   "nanny_blocks": [
+    {
+     "title_gu": "દડાનો ટપાલી: બેસીને ગબડાવો",
+     "icon": "⚽",
+     "min": 5,
+     "transition_gu": "હવે ટોપલીમાં પાર્સલ નાખીએ",
+     "items": [
+      {
+       "icon": "🧦",
+       "label_gu": "નરમ દડો",
+       "do_gu": "બે ગાદલા સામસામે મૂકો, બેસો",
+       "say_gu": "જો, નરમ દડો!"
+      },
+      {
+       "icon": "⚽",
+       "label_gu": "ધીમે ગબડાવો",
+       "do_gu": "દડો જમીન પર ધીમે ગબડાવો",
+       "say_gu": "દડો ધીમે, ધીમે..."
+      },
+      {
+       "icon": "🙌",
+       "label_gu": "પકડો",
+       "do_gu": "હાથ ખોલી દડો અટકાવો બતાવો",
+       "say_gu": "હાથથી પકડો!"
+      },
+      {
+       "icon": "🔁",
+       "label_gu": "મારો વારો",
+       "do_gu": "હાથ ઘૂંટણ પર, રાહ જુઓ",
+       "say_gu": "મારો વારો... રાહ જુઓ"
+      },
+      {
+       "icon": "⭐",
+       "label_gu": "તારો વારો",
+       "do_gu": "દડો બાળક તરફ ગબડાવો, તાળી",
+       "say_gu": "હવે તારો વારો! શાબાશ"
+      }
+     ]
+    },
+    {
+     "title_gu": "ટોપલીમાં પાર્સલ",
+     "icon": "📮",
+     "min": 6,
+     "transition_gu": "હવે આકાર જાસૂસ બનીએ",
+     "items": [
+      {
+       "icon": "🧺",
+       "label_gu": "ટોપલી",
+       "do_gu": "ટોપલી દીવાલ પાસે મૂકો",
+       "say_gu": "આ પોસ્ટ બોક્સ છે"
+      },
+      {
+       "icon": "📦",
+       "label_gu": "દાદીનું પાર્સલ",
+       "do_gu": "ગાદલા પર ઊભા રહી ગબડાવો",
+       "say_gu": "આ પાર્સલ દાદી માટે!"
+      },
+      {
+       "icon": "🚶",
+       "label_gu": "દડો લાવો",
+       "do_gu": "ચાલીને દડો લઈ આવો",
+       "say_gu": "દડો લઈ આવો"
+      },
+      {
+       "icon": "🔄",
+       "label_gu": "ગોળ ફરો",
+       "do_gu": "ગાદલાની આસપાસ ચાલો",
+       "say_gu": "ટપાલી વાન, ગોળ ગોળ!"
+      },
+      {
+       "icon": "👀",
+       "label_gu": "મારો વારો",
+       "do_gu": "તમે ગબડાવો, બાળક જુએ",
+       "say_gu": "હવે મારો વારો, જો!"
+      },
+      {
+       "icon": "🤗",
+       "label_gu": "અટકો, ભેટો",
+       "do_gu": "ગબડાવો, અટકો, દડો ભેટો",
+       "say_gu": "ગબડાવો... અટકો! ભેટો!"
+      }
+     ]
+    },
+    {
+     "title_gu": "આકાર જાસૂસ: ગોળ, ચોરસ",
+     "icon": "🔍",
+     "min": 5,
+     "transition_gu": "હવે ત્રિકોણ છત શોધીએ",
+     "items": [
+      {
+       "icon": "🧼",
+       "label_gu": "હાથ ધુઓ",
+       "do_gu": "સાથે હાથ ધુઓ, બેસો",
+       "say_gu": "પહેલાં હાથ ધોઈએ"
+      },
+      {
+       "icon": "⭕",
+       "label_gu": "ગોળ ઢાંકણ",
+       "do_gu": "આંગળી ગોળ ફેરવો",
+       "say_gu": "આ ગોળ છે, સર્કલ!"
+      },
+      {
+       "icon": "🔄",
+       "label_gu": "ખૂણો નથી",
+       "do_gu": "ઢાંકણ ધીમે ગબડાવો",
+       "say_gu": "ખૂણો નથી, ગબડે છે!"
+      },
+      {
+       "icon": "🟦",
+       "label_gu": "ચોરસ રૂમાલ",
+       "do_gu": "બાજુઓ અડો, ખૂણા ટપકો",
+       "say_gu": "આ ચોરસ છે!"
+      },
+      {
+       "icon": "📖",
+       "label_gu": "લાંબી ચોપડી",
+       "do_gu": "ચોપડીની લાંબી બાજુ બતાવો",
+       "say_gu": "ચોપડી લાંબી છે, રેક્ટેંગલ!"
+      }
+     ]
+    },
+    {
+     "title_gu": "ત્રિકોણ છત + મનપસંદ",
+     "icon": "🏠",
+     "min": 5,
+     "transition_gu": "હવે ઊંઘતું કુટુંબ",
+     "items": [
+      {
+       "icon": "🔺",
+       "label_gu": "ત્રિકોણ",
+       "do_gu": "રૂમાલની અણી ઉપર રાખો",
+       "say_gu": "આ ત્રિકોણ છે, ત્રણ બાજુ!"
+      },
+      {
+       "icon": "🏠",
+       "label_gu": "છત",
+       "do_gu": "ત્રિકોણ ચોપડી પર મૂકો",
+       "say_gu": "જુઓ, ઘરની છત!"
+      },
+      {
+       "icon": "⭕",
+       "label_gu": "ગોળ આપો",
+       "do_gu": "બધું હારમાં મૂકો, ગોળ માંગો",
+       "say_gu": "જાસૂસ, ગોળ વાળું આપો!"
+      },
+      {
+       "icon": "🔺",
+       "label_gu": "છત ક્યાં?",
+       "do_gu": "ત્રિકોણ તરફ બતાવવા દો",
+       "say_gu": "ત્રિકોણ છત ક્યાં છે?"
+      },
+      {
+       "icon": "❤️",
+       "label_gu": "મનપસંદ",
+       "do_gu": "એક આકાર પસંદ કરી પકડો",
+       "say_gu": "તને કયો ગમે છે?"
+      }
+     ]
+    },
+    {
+     "title_gu": "ઊંઘતું કુટુંબ: નમસ્તે + વાર્તા",
+     "icon": "🧸",
+     "min": 5,
+     "transition_gu": "હવે ધાબળો ઓઢાડીએ",
+     "items": [
+      {
+       "icon": "🧸",
+       "label_gu": "મમ્મી",
+       "do_gu": "એક રમકડું અડી નામ બોલો",
+       "say_gu": "આ મમ્મી છે, હેલો!"
+      },
+      {
+       "icon": "🧸",
+       "label_gu": "પપ્પા",
+       "do_gu": "બીજું રમકડું બતાવો",
+       "say_gu": "આ પપ્પા છે, હેલો!"
+      },
+      {
+       "icon": "👶",
+       "label_gu": "હું",
+       "do_gu": "ત્રીજું રમકડું બાળકને આપો",
+       "say_gu": "અને આ તું છે!"
+      },
+      {
+       "icon": "🥭",
+       "label_gu": "કેરી ખાધી",
+       "do_gu": "ખાવાનો અભિનય કરો",
+       "say_gu": "કુટુંબે કેરી ખાધી, યમ્મી!"
+      },
+      {
+       "icon": "🎠",
+       "label_gu": "હીંચકો",
+       "do_gu": "હાથ હીંચકા જેમ હલાવો",
+       "say_gu": "પાર્કમાં હીંચકો ખાધો!"
+      }
+     ]
+    },
+    {
+     "title_gu": "ધાબળો + શુભ રાત્રિ",
+     "icon": "🌙",
+     "min": 4,
+     "transition_gu": "હવે શાંત શુભ રાત્રિ",
+     "items": [
+      {
+       "icon": "🛏️",
+       "label_gu": "પથારી",
+       "do_gu": "રમકડાં ગાદલા પર સુવડાવો",
+       "say_gu": "બધા પથારીમાં સૂઈ જાઓ"
+      },
+      {
+       "icon": "🧣",
+       "label_gu": "ધાબળો",
+       "do_gu": "સાથે ધાબળો ખેંચો, રમકડાં પર જ",
+       "say_gu": "ધીમે ધાબળો ઓઢાડો"
+      },
+      {
+       "icon": "👋",
+       "label_gu": "શુભ રાત્રિ",
+       "do_gu": "દરેકને ધીમે થપથપાવો",
+       "say_gu": "શુભ રાત્રિ, બધાને!"
+      },
+      {
+       "icon": "🌸",
+       "label_gu": "શ્વાસ",
+       "do_gu": "ફૂલ સૂંઘો, ધીમે ફૂંક મારો",
+       "say_gu": "ફૂલ સૂંઘો... ધીમે ફૂંક"
+      }
+     ]
+    },
+    {
+     "title_gu": "શુભ રાત્રિ, ઘર",
+     "icon": "🏡",
+     "min": 5,
+     "transition_gu": "પૂરું! વસ્તુઓ જગ્યાએ મૂકો",
+     "items": [
+      {
+       "icon": "🤗",
+       "label_gu": "ભેટો",
+       "do_gu": "ખોળામાં બેસાડી ભેટો",
+       "say_gu": "આવ, ભેટીએ"
+      },
+      {
+       "icon": "⚽",
+       "label_gu": "દડો યાદ",
+       "do_gu": "દડાની વાત ધીમે કહો",
+       "say_gu": "આજે દડો ગબડાવ્યો!"
+      },
+      {
+       "icon": "⭕",
+       "label_gu": "ગોળ યાદ",
+       "do_gu": "હવામાં ગોળ દોરો",
+       "say_gu": "ગોળ આકાર જોયો!"
+      },
+      {
+       "icon": "👨‍👩‍👧",
+       "label_gu": "કુટુંબ યાદ",
+       "do_gu": "કુટુંબનું નામ બોલો",
+       "say_gu": "કુટુંબને શુભ રાત્રિ બોલ્યા!"
+      },
+      {
+       "icon": "🌬️",
+       "label_gu": "ત્રણ શ્વાસ",
+       "do_gu": "ત્રણ ધીમા શ્વાસ લો",
+       "say_gu": "એક, બે, ત્રણ... શુભ રાત્રિ"
+      }
+     ]
+    }
+   ]
   }
  ],
  "note": "Activities mapped to topics in the supplied Cambridge EY-1 curriculum PDF. Not Cambridge-accredited or Cambridge-recommended."
